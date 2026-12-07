@@ -50,6 +50,6 @@
       leftTitle: "NOAA // ATLANTIC SURGE", leftVal: "CAT-3 · 118 MPH", rightTitle: "MIAMI INSURANCE", rightVal: "EXTREME RISK",
       alert: 0.52, drops: 58, sheenCol: [165, 224, 255],
     });
-    G.drawTargetBox(ctx, 645, 520, 220, "佛州海岸 · 超级飓风警报", "#f97316", 0.5 + 0.5 * Math.sin(t * 7));
+    G.drawTargetBox(ctx, 645, 520, 220, "MIAMI · CAT-3 HURRICANE", "#f97316", 0.5 + 0.5 * Math.sin(t * 7));
   };
 })();

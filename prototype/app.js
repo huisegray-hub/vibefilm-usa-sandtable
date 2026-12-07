@@ -1,4 +1,4 @@
-// Main controller for 《假如你现在身处美国》 V2 Sandtable + Full-Screen Monitor FPV
+// Main controller for IF YOU WERE IN THE USA — V2 Sandtable + Full-Screen Monitor FPV
 (function () {
   const DATA = window.USA_DATA;
   if (!DATA) return;
@@ -90,18 +90,18 @@
 
     renderMiniRegionBlock(card, tier);
     $("monRegionName").textContent = card.name;
-    $("monRegionSub").textContent = `${card.motto || ""} · ${card.en_name || ""}`;
+    $("monRegionSub").textContent = `${card.motto} · ${card.route}`;
     if ($("monEventNote")) $("monEventNote").textContent = card.fpv_note || card.highlight;
     $("monCamText").textContent = `US-SAT // CAM-${String(card.order).padStart(2, "0")}`;
 
     if (window.renderCapitolShield) window.renderCapitolShield($("capitolShield"), card, tier, card.score);
     if (window.renderFederalMatrix) window.renderFederalMatrix($("federalMatrix"), card, tier, DATA.meta.dimensions, 1.0);
 
-    const badgeMap = { T1: "安居参考", T2: "出行留意", T3: "风险提示", T4: "高度慎行", T5: "红区警示" };
+    const badgeMap = { T1: "SAFE TIP", T2: "ADVISORY", T3: "WARNING", T4: "HIGH RISK", T5: "RED ALERT" };
     $("envPill").textContent = `★ ${card.env_tag}`;
     $("dossierHead").textContent = card.landmarks;
     $("dossierBody").innerHTML = card.summary_html;
-    if ($("cautionBadge")) $("cautionBadge").textContent = badgeMap[card.tier] || "出行提醒";
+    if ($("cautionBadge")) $("cautionBadge").textContent = badgeMap[card.tier] || "ADVISORY";
     $("dossierWarn").textContent = card.warning.replace(/^⚠\s*/, "");
     syncSelectorHighlight();
   }

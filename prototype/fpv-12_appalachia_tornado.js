@@ -51,7 +51,7 @@
     }
     G.drawRain(ctx, w, 1345, t, 185, -38, "rgba(195,214,240,0.48)");
 
-    G.drawTargetBox(ctx, fx, 680, 235, "强龙卷走廊 · 断层红警", "#d946ef", 0.5 + 0.5 * Math.sin(t * 9));
+    G.drawTargetBox(ctx, fx, 680, 235, "TORNADO ALLEY · EF-4", "#d946ef", 0.5 + 0.5 * Math.sin(t * 9));
     G.drawCinematicVehicleCab(ctx, w, h, t, ox, oy, {
       status: "NWS // EF-4 TORNADO", speed: "TAKE COVER · 165 MPH", sub: "I-40 · DOPPLER HOOK",
       accent: "#d946ef", alert: 0.85, hoodC: [36, 32, 46], drops: 48,

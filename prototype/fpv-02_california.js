@@ -54,7 +54,7 @@
       if (i % 7 === 0) G.glow(ctx, ex, ey, 16, [255, 120, 40], 0.55);
     }
 
-    G.drawTargetBox(ctx, 645, 595, 220, "加州山火与烟霾红警", "#f97316", 0.5 + 0.5 * Math.sin(t * 8));
+    G.drawTargetBox(ctx, 645, 595, 220, "LA WILDFIRE · AQI RED", "#f97316", 0.5 + 0.5 * Math.sin(t * 8));
     G.drawCinematicVehicleCab(ctx, w, h, t, ox, oy, {
       status: "US-101 // WILDFIRE", speed: "AQI 218 · EVAC", sub: "SANTA ANA WIND 48KT",
       accent: "#f97316", alert: 0.72, hoodC: [56, 26, 22], drops: 0,

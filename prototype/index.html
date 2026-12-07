@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>《假如你现在身处美国》2026 美利坚星条态势沙盘 (1080×1920)</title>
+  <title>IF YOU WERE IN THE USA — 2026 Continental Sandtable (1080×1920)</title>
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -15,16 +15,16 @@
           <div class="navy-vignette"></div>
           <div class="danger-pulse"></div>
 
-          <!-- 1. 超大真实卫星地貌美国沙盘主角框 (1110px) + 星条联邦金红蓝镶边 -->
+          <!-- 1. Oversized real-satellite USA sandtable hero frame (1110px) + stars-and-stripes trim -->
           <section class="map-box">
             <div class="americana-trim trim-top"></div>
             <div class="americana-trim trim-bot"></div>
             <span class="federal-corner fc-tl"></span><span class="federal-corner fc-tr"></span>
             <span class="federal-corner fc-bl"></span><span class="federal-corner fc-br"></span>
-            <div class="tac-telemetry" id="tacTelemetry">USA · 01/12 · 40°43'N 74°00'W</div>
+            <div class="tac-telemetry" id="tacTelemetry">USA · 01/15 · 40°43'N 74°00'W</div>
             <div id="usaMapSvg" class="continent-map-svg"></div>
 
-            <!-- 左上角：星条联邦海军蓝实景侦察窗 -->
+            <!-- Top-left: federal navy live recon window -->
             <div class="scenery-recon" id="sceneryReconCard">
               <div class="sr-topbar">
                 <span class="sr-live"><i></i>LIVE RECON <span class="sr-stars">★★★</span></span>
@@ -33,49 +33,49 @@
               <div class="sr-img-wrap">
                 <img id="sceneryImg" src="" alt="US Regional Landscape" />
               </div>
-              <div class="sr-caption" id="sceneryCaption">纽约曼哈顿 · 东岸摩天楼群与布鲁克林大桥暮色</div>
+              <div class="sr-caption" id="sceneryCaption">Manhattan skyline and the Hudson at dusk</div>
             </div>
 
             <div class="map-legend" id="mapLegend">
-              <span class="lg"><i class="sw" style="background:#dc2626"></i>高危/极危</span>
-              <span class="lg"><i class="sw" style="background:#eab308"></i>冰火/承压</span>
-              <span class="lg"><i class="sw" style="background:#22c55e"></i>宜居稳区</span>
-              <span class="lg"><i class="sw-river"></i>密西西比</span>
-              <span class="lg"><i class="sw-hwy"></i>66号/I-95</span>
-              <span class="lg"><i class="sw-border"></i>边境线</span>
+              <span class="lg"><i class="sw" style="background:#dc2626"></i>HIGH / RED</span>
+              <span class="lg"><i class="sw" style="background:#eab308"></i>MIXED / STRAIN</span>
+              <span class="lg"><i class="sw" style="background:#22c55e"></i>LIVABLE</span>
+              <span class="lg"><i class="sw-river"></i>MISSISSIPPI</span>
+              <span class="lg"><i class="sw-hwy"></i>US-66 / I-95</span>
+              <span class="lg"><i class="sw-border"></i>BORDER</span>
             </div>
           </section>
 
-          <!-- 2. 原创美国文化双仪区：左「国会圆顶·美利坚态势盾徽」 + 右「联邦六维光柱矩阵」 -->
+          <!-- 2. Original dual-instrument block: Capitol shield score + federal six-axis matrix -->
           <section class="usa-hud-row">
             <div class="capitol-shield-panel" id="capitolShield"></div>
             <div class="federal-matrix-panel" id="federalMatrix"></div>
           </section>
 
-          <!-- 3. 联邦宪章情报铭牌（顶部星条彩带 + 分级配色提示条） -->
+          <!-- 3. Federal charter briefing plaque (stars-and-stripes ribbon + tier status strip) -->
           <section class="briefing-panel" id="dossierBox">
             <div class="bp-americana-ribbon"></div>
             <div class="bp-top-strip">
-              <span class="env-pill" id="envPill">★ 东岸中枢 · 金融政经</span>
-              <span class="bp-landmarks" id="dossierHead">纽约曼哈顿 · 华盛顿特区 · 费城独立厅</span>
+              <span class="env-pill" id="envPill">★ FINANCE HUB · HIGH COST</span>
+              <span class="bp-landmarks" id="dossierHead">Manhattan · Times Square · Brooklyn Bridge</span>
             </div>
             <div class="bp-body" id="dossierBody"></div>
             <div class="bp-caution-strip" id="cautionStrip">
-              <span class="caution-badge" id="cautionBadge">出行提醒</span>
+              <span class="caution-badge" id="cautionBadge">ADVISORY</span>
               <span class="caution-text" id="dossierWarn"></span>
             </div>
           </section>
 
-          <!-- 电影感开场主题区 -->
+          <!-- Cinematic intro theme block -->
           <section class="intro-theme-block" id="introThemeBlock" aria-hidden="true">
             <div class="it-motto" id="hookMotto">★ UNITED STATES OF AMERICA · 2026 ★</div>
-            <h2 class="it-title" id="hookTitle">假如你现在<br /><span>身处美国</span></h2>
+            <h2 class="it-title" id="hookTitle">IF YOU WERE<br /><span>IN THE USA</span></h2>
             <div class="it-divider" id="hookDiv"></div>
-            <p class="it-question" id="hookQ">15 大陆战略分区真实地貌评测 · 哪里依然宜居从容？</p>
-            <div class="it-teaser" id="hookTeaser">高危与净土剧烈拉扯，深南墨西哥湾压轴爆表！</div>
+            <p class="it-question" id="hookQ">15 Continental Zones · Where Is America Still Livable?</p>
+            <div class="it-teaser" id="hookTeaser">HAVENS VS CRISIS — DEEP SOUTH HITS RED ALERT!</div>
           </section>
 
-          <!-- 全屏 1080×1920 监视器第一视角（美国星条饰条 + 区域剪影 + 态势注记） -->
+          <!-- Full-screen 1080×1920 monitor POV (stars-and-stripes frame + zone silhouette + status notes) -->
           <section class="fpv-fullscreen" id="fpvFullscreen" aria-hidden="true">
             <canvas id="fpvCanvas" width="1080" height="1920"></canvas>
             <div class="mon-crt"></div>
@@ -94,21 +94,21 @@
               <div class="mon-region-lockup">
                 <div class="mon-mini-map" id="monMiniMap"></div>
                 <div class="mon-name-col">
-                  <div class="mon-region-name" id="monRegionName">纽约与大西洋中岸</div>
-                  <div class="mon-region-sub" id="monRegionSub">EMPIRE &amp; CAPITOL · MID-ATLANTIC CORRIDOR</div>
-                  <div class="mon-event-note" id="monEventNote">态势：曼哈顿雨夜车水马龙，霓虹与高架地铁交错</div>
+                  <div class="mon-region-name" id="monRegionName">NY Tri-State Metro</div>
+                  <div class="mon-region-sub" id="monRegionSub">EMPIRE · EXCELSIOR · I-95</div>
+                  <div class="mon-event-note" id="monEventNote">STATUS: Rainy Manhattan traffic, Empire State neon, patrol lights strobing</div>
                 </div>
               </div>
             </div>
           </section>
 
-          <!-- 终极总结卡浮层 -->
+          <!-- Final summary overlay -->
           <section class="summary-overlay" id="summaryOverlay" aria-hidden="true">
             <div class="summary-americana-top"></div>
             <div class="summary-header">
-              <div class="summary-kicker">★ UNITED STATES · 全境卫星侦察完毕 ★</div>
-              <h2 class="summary-title">美国 15 大陆战略分区总览</h2>
-              <p class="summary-sub">2026 真实地貌沙盘评估 · 五档宜居与风险分化分布</p>
+              <div class="summary-kicker">★ UNITED STATES · CONTINENTAL RECON COMPLETE ★</div>
+              <h2 class="summary-title">USA 15-ZONE BRIEFING</h2>
+              <p class="summary-sub">2026 Real Satellite Terrain · Five-Tier Livability &amp; Risk Distribution</p>
             </div>
             <div class="summary-tier-bar" id="summaryTierBar"></div>
             <div class="summary-grid" id="summaryGrid"></div>
@@ -118,16 +118,16 @@
     </main>
 
     <aside class="control-dock" id="controlDock">
-      <div class="dock-header"><h3>美国文化沙盘</h3><span class="dock-spec">1080×1920</span></div>
+      <div class="dock-header"><h3>USA Sandtable</h3><span class="dock-spec">1080×1920</span></div>
       <div class="dock-actions">
-        <button id="btnPrev" class="dock-btn">← 上一区</button>
-        <button id="btnFpvToggle" class="dock-btn primary">◎ 监视器视角</button>
-        <button id="btnNext" class="dock-btn">下一区 →</button>
+        <button id="btnPrev" class="dock-btn">← Prev</button>
+        <button id="btnFpvToggle" class="dock-btn primary">◎ FPV Monitor</button>
+        <button id="btnNext" class="dock-btn">Next →</button>
       </div>
       <div class="dock-sub-actions">
-        <button id="btnIntro" class="dock-btn subtle">★ 开场</button>
-        <button id="btnSummary" class="dock-btn subtle">★ 总结</button>
-        <button id="btnRenderMode" class="dock-btn subtle">⛶ 纯净</button>
+        <button id="btnIntro" class="dock-btn subtle">★ Intro</button>
+        <button id="btnSummary" class="dock-btn subtle">★ Summary</button>
+        <button id="btnRenderMode" class="dock-btn subtle">⛶ Clean</button>
       </div>
       <div class="card-selector" id="cardSelector"></div>
     </aside>

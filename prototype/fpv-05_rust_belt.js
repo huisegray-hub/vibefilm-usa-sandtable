@@ -60,6 +60,6 @@
       alert: 0.45, drops: 34, sheenCol: [186, 220, 255],
     });
     ctx.restore();
-    G.drawTargetBox(ctx, 470, 420, 215, "芝加哥严冬 · 铁锈治安承压", "#f97316", 0.5 + 0.5 * Math.sin(t * 6));
+    G.drawTargetBox(ctx, 470, 420, 215, "CHICAGO · POLAR VORTEX", "#f97316", 0.5 + 0.5 * Math.sin(t * 6));
   };
 })();

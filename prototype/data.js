@@ -1,8 +1,8 @@
 window.USA_DATA = {
   "meta": {
-    "title": "假如你现在身处美国",
+    "title": "IF YOU WERE IN THE USA",
     "seal": "USA",
-    "period": "2026 实时态势 · 15 大陆战略分区",
+    "period": "2026 SITREP · 15 CONTINENTAL ZONES",
     "watermark": "@VibeFilm",
     "total_cards": 15,
     "card_duration_sec": 9.0,
@@ -18,33 +18,33 @@ window.USA_DATA = {
     "dimensions": [
       {
         "key": "crime",
-        "label": "治安"
+        "label": "CRIME"
       },
       {
         "key": "cost",
-        "label": "物价"
+        "label": "COST"
       },
       {
         "key": "climate",
-        "label": "灾候"
+        "label": "CLIMATE"
       },
       {
         "key": "disorder",
-        "label": "失序"
+        "label": "ORDER"
       },
       {
         "key": "infra",
-        "label": "基建"
+        "label": "INFRA"
       },
       {
         "key": "tension",
-        "label": "撕裂"
+        "label": "DIVIDE"
       }
     ]
   },
   "tiers": {
     "T1": {
-      "name": "宜居稳区",
+      "name": "LIVABLE",
       "emoji": "🙂",
       "color": "#22C55E",
       "glow": "rgba(34,197,94,0.55)",
@@ -52,7 +52,7 @@ window.USA_DATA = {
       "max": 25
     },
     "T2": {
-      "name": "冰火交织",
+      "name": "MIXED",
       "emoji": "😟",
       "color": "#EAB308",
       "glow": "rgba(234,179,8,0.55)",
@@ -60,7 +60,7 @@ window.USA_DATA = {
       "max": 14
     },
     "T3": {
-      "name": "承压地带",
+      "name": "STRAINED",
       "emoji": "😡",
       "color": "#F97316",
       "glow": "rgba(249,115,22,0.58)",
@@ -68,7 +68,7 @@ window.USA_DATA = {
       "max": -11
     },
     "T4": {
-      "name": "乱象重区",
+      "name": "CRITICAL",
       "emoji": "👿",
       "color": "#D946EF",
       "glow": "rgba(217,70,239,0.62)",
@@ -76,7 +76,7 @@ window.USA_DATA = {
       "max": -26
     },
     "T5": {
-      "name": "漩涡红区",
+      "name": "RED ZONE",
       "emoji": "👿",
       "color": "#DC2626",
       "glow": "rgba(220,38,38,0.88)",
@@ -88,16 +88,16 @@ window.USA_DATA = {
     {
       "order": 1,
       "id": "ny_metro",
-      "name": "纽约三州都市圈",
+      "name": "NY Tri-State Metro",
       "en_name": "NEW YORK TRI-STATE",
       "motto": "EMPIRE · EXCELSIOR",
       "route": "I-95",
-      "env_tag": "华尔街核 · 天价围城",
+      "env_tag": "FINANCE HUB · HIGH COST",
       "coords": "40°43'N 74°00'W",
-      "landmarks": "纽约曼哈顿 · 时代广场 · 布鲁克林大桥",
+      "landmarks": "Manhattan · Times Square · Brooklyn Bridge",
       "score": 5,
       "tier": "T2",
-      "rating": "摩天围城",
+      "rating": "URBAN SQUEEZE",
       "risks": {
         "crime": 52,
         "cost": 96,
@@ -106,27 +106,27 @@ window.USA_DATA = {
         "infra": 64,
         "tension": 56
       },
-      "highlight": "华尔街与全球顶尖机遇集聚，但天价房租、拥堵费与老旧地铁治安令生存承压",
-      "summary_html": "全美金融与文化跳动心脏，顶级就业、高校与医疗资源无出其右。<span class=\"d-hl\">但全美居首的房租税负、百年老旧地铁故障与夜间局部治安分化，令普通人步履维艰</span>。",
-      "warning": "夜间乘地铁优选首尾车厢，避开布朗克斯与曼哈顿边缘偏僻街口",
+      "highlight": "Wall Street power and top-tier jobs, but brutal rents and aging subways squeeze daily life",
+      "summary_html": "America's financial and cultural heart, with unmatched jobs, universities and hospitals. <span class=\"d-hl\">But the nation's highest rents, a century-old subway and uneven night safety grind ordinary life down</span>.",
+      "warning": "Night: ride end cars. Avoid the Bronx and empty Midtown blocks.",
       "scenery_img": "../assets/scenery/ny_metro.jpg",
-      "scenery_caption": "纽约曼哈顿 · 东岸摩天楼群与哈德逊河暮色",
+      "scenery_caption": "Manhattan skyline and the Hudson at dusk",
       "fpv_mode": "ny_metro_cab",
-      "fpv_note": "态势：曼哈顿雨夜车流如织，帝国大厦霓虹与高架列车掠过，警灯频闪巡控"
+      "fpv_note": "STATUS: Rainy Manhattan traffic, Empire State neon, patrol lights strobing the wet avenue"
     },
     {
       "order": 2,
       "id": "california",
-      "name": "加利福尼亚黄金海岸",
+      "name": "California Coast",
       "en_name": "CALIFORNIA PACIFIC",
       "motto": "EUREKA · GOLDEN STATE",
       "route": "US-101",
-      "env_tag": "科创高地 · 山火极化",
+      "env_tag": "TECH HUB · WILDFIRE RISK",
       "coords": "34°03'N 118°15'W",
-      "landmarks": "旧金山硅谷 · 洛杉矶好莱坞 · 太平洋一号公路",
+      "landmarks": "Silicon Valley · Hollywood · Pacific Coast Hwy",
       "score": -18,
       "tier": "T3",
-      "rating": "山火极化",
+      "rating": "WILDFIRE SPLIT",
       "risks": {
         "crime": 68,
         "cost": 96,
@@ -135,27 +135,27 @@ window.USA_DATA = {
         "infra": 64,
         "tension": 72
       },
-      "highlight": "硅谷AI浪潮与好莱坞光环仍在，却深陷天价物价、致命山火与街头失序",
-      "summary_html": "硅谷科技引擎与阳光海滩依旧领跑全球，多元气候堪称北美翘楚。<span class=\"d-hl\">但天价房价油价、频发山火与保险退保潮、砸车盗抢与流浪营地正剧烈撕裂城市体验</span>。",
-      "warning": "车内切勿留置任何包袋防砸窗，夏秋季紧盯山火烟霾与疏散预警",
+      "highlight": "Silicon Valley AI and Hollywood glamour endure, yet brutal costs, wildfires and street disorder deepen",
+      "summary_html": "Silicon Valley's tech engine and sunny beaches still lead the world. <span class=\"d-hl\">But extreme housing costs, repeated wildfires, insurance flight and car break-ins are tearing the city experience apart</span>.",
+      "warning": "Never leave bags in cars; track wildfire smoke and evacuations.",
       "scenery_img": "../assets/scenery/california.jpg",
-      "scenery_caption": "加利福尼亚 · 洛杉矶棕榈湖岸与太平洋都会天际线",
+      "scenery_caption": "Los Angeles palms and the Pacific skyline",
       "fpv_mode": "california_wildfire",
-      "fpv_note": "态势：101公路晚霞被橙红山火烟浪吞没，消防直升机低空洒水掠过棕榈天际"
+      "fpv_note": "ALERT: Sunset on Highway 101 swallowed by orange wildfire smoke and low water drops"
     },
     {
       "order": 3,
       "id": "northern_rockies",
-      "name": "北落基山·黄石荒野",
+      "name": "Northern Rockies",
       "en_name": "NORTHERN ROCKIES",
       "motto": "BIG SKY · YELLOWSTONE",
       "route": "I-90",
-      "env_tag": "雪峰牧野 · 极低犯罪",
+      "env_tag": "ALPINE WILD · LOW CRIME",
       "coords": "44°25'N 110°35'W",
-      "landmarks": "黄石国家公园 · 大提顿雪峰 · 冰川国家公园",
+      "landmarks": "Yellowstone · Grand Teton · Glacier National Park",
       "score": 20,
       "tier": "T1",
-      "rating": "雪峰净境",
+      "rating": "ALPINE HAVEN",
       "risks": {
         "crime": 18,
         "cost": 46,
@@ -164,27 +164,27 @@ window.USA_DATA = {
         "infra": 36,
         "tension": 22
       },
-      "highlight": "黄石与大提顿雪峰环绕、社区秩序井然，全美极低暴力率与远离大都会喧嚣",
-      "summary_html": "横跨蒙大拿、怀俄明与爱达荷的广袤雪山牧野，保有美国最纯粹的自然与边疆自由。<span class=\"d-hl\">街头暴力与药物失序率极低、邻里互信度高，成为越来越多美国家庭向往的安宁腹地</span>。",
-      "warning": "冬季高海拔山口暴雪封路频发须备雪胎，野外徒步谨防棕熊与失温",
+      "highlight": "Yellowstone and Grand Teton peaks, tight-knit towns and the nation's lowest violent crime",
+      "summary_html": "Montana, Wyoming and Idaho's vast snow country still holds America's purest wild and frontier freedom. <span class=\"d-hl\">Street violence and drug disorder are rare, neighbors trust each other, and families keep moving in</span>.",
+      "warning": "Winter passes need snow tires; watch for bears and hypothermia.",
       "scenery_img": "../assets/scenery/northern_rockies.jpg",
-      "scenery_caption": "北落基山 · 怀俄明大提顿雪峰与经典木屋谷仓",
+      "scenery_caption": "Grand Teton peaks above a Wyoming barn",
       "fpv_mode": "northern_rockies_lodge",
-      "fpv_note": "态势：金色晨曦穿透大提顿皑皑雪峰与松林镜湖，白头海雕滑翔过宁静晴空"
+      "fpv_note": "STATUS: Golden dawn over the Tetons, pine lakes and a gliding bald eagle"
     },
     {
       "order": 4,
       "id": "texas",
-      "name": "德克萨斯孤星腹地",
+      "name": "Lone Star Texas",
       "en_name": "LONE STAR TEXAS",
       "motto": "LONE STAR STATE",
       "route": "I-35",
-      "env_tag": "免税扩张 · 酷热承压",
+      "env_tag": "NO TAX · HEAT & GRID",
       "coords": "30°16'N 97°45'W",
-      "landmarks": "奥斯汀硅丘 · 达拉斯都市圈 · 休斯敦航天城",
+      "landmarks": "Austin · Dallas · Houston Space Center",
       "score": 10,
       "tier": "T2",
-      "rating": "孤星扩张",
+      "rating": "LONE STAR BOOM",
       "risks": {
         "crime": 56,
         "cost": 44,
@@ -193,27 +193,27 @@ window.USA_DATA = {
         "infra": 62,
         "tension": 66
       },
-      "highlight": "免州个税吸引企业人口狂涌，但夏季极端酷热、独立电网承压与持枪隐患并存",
-      "summary_html": "能源、航天与科技产业齐头并进，免征州所得税令奥斯汀与达拉斯持续高速扩张。<span class=\"d-hl\">但独立电网在极端酷热与寒潮下屡现告警，叠加高拥枪率与南部边境执法摩擦</span>。",
-      "warning": "夏季车内高温致命且高速路怒频发，居家务必常备应急发电与饮水",
+      "highlight": "No state income tax draws companies and people, but brutal heat and a fragile grid strain",
+      "summary_html": "Energy, aerospace and tech thrive as zero income tax fuels Austin and Dallas growth. <span class=\"d-hl\">But the isolated grid warns repeatedly in heat and cold, with high gun ownership and border friction</span>.",
+      "warning": "Summer cars turn deadly; keep backup power and water at home.",
       "scenery_img": "../assets/scenery/texas.jpg",
-      "scenery_caption": "德克萨斯 · 奥斯汀孤星都市暮色与河岸倒影",
+      "scenery_caption": "Austin's lone-star skyline reflected at dusk",
       "fpv_mode": "texas_highway",
-      "fpv_note": "态势：火烧云灼烤德州油田叩头虫与风电矩阵，热浪翻涌电网负荷拉警"
+      "fpv_note": "ALERT: Heat haze over Texas oil pumps and wind farms, grid load flashing red"
     },
     {
       "order": 5,
       "id": "rust_belt",
-      "name": "大湖铁锈心腹·芝加哥",
+      "name": "Great Lakes Rust",
       "en_name": "GREAT LAKES RUST BELT",
       "motto": "WINDY CITY · STEEL",
       "route": "I-94",
-      "env_tag": "工业遗痕 · 严冬治安",
+      "env_tag": "INDUSTRIAL SCARS · DEEP FREEZE",
       "coords": "41°53'N 87°38'W",
-      "landmarks": "芝加哥威利斯大厦 · 密歇根湖岸 · 底特律汽车城",
+      "landmarks": "Willis Tower · Lake Michigan · Detroit",
       "score": -16,
       "tier": "T3",
-      "rating": "铁锈余寒",
+      "rating": "RUST & FREEZE",
       "risks": {
         "crime": 80,
         "cost": 46,
@@ -222,27 +222,27 @@ window.USA_DATA = {
         "infra": 68,
         "tension": 58
       },
-      "highlight": "芝加哥建筑群壮阔且房价亲民，但工业外流遗痕、严寒暴雪与城南枪案阴影犹存",
-      "summary_html": "坐拥世界级淡水湖岸与芝加哥建筑传奇，房价物价远比纽约加州友好亲民。<span class=\"d-hl\">但传统制造衰落导致底特律及芝加哥南区枪案频发，严冬极地涡旋令出行极度严酷</span>。",
-      "warning": "严守南北街区分界线避免夜间误入高危区，冬季警惕零下冻伤与暴雪",
+      "highlight": "Chicago's grand skyline and cheap housing offset industrial decline, blizzards and South Side shootings",
+      "summary_html": "World-class freshwater shores and Chicago's architecture keep costs far below the coasts. <span class=\"d-hl\">But deindustrialization left Detroit and the South Side with gun violence, and polar vortex winters make travel brutal</span>.",
+      "warning": "Stay north of the South Side line at night; guard against frostbite.",
       "scenery_img": "../assets/scenery/rust_belt.jpg",
-      "scenery_caption": "芝加哥 · 密歇根湖畔港湾与大湖摩天楼天际线",
+      "scenery_caption": "Chicago's lakefront harbor and skyline",
       "fpv_mode": "rust_belt_ltrain",
-      "fpv_note": "态势：极地暴雪席卷芝加哥高架铁轨与威利斯大厦，暮色铁锈区警灯闪耀"
+      "fpv_note": "STATUS: Polar blizzard over Chicago's elevated tracks, Willis Tower and rust-belt patrol lights"
     },
     {
       "order": 6,
       "id": "northern_plains",
-      "name": "北方大平原·中西部粮仓",
+      "name": "Northern Plains",
       "en_name": "NORTHERN PLAINS",
       "motto": "AMERICA'S BREADBASKET",
       "route": "US-83",
-      "env_tag": "玉米粮仓 · 房价友好",
+      "env_tag": "BREADBASKET · LOW COST",
       "coords": "44°58'N 93°16'W",
-      "landmarks": "明尼阿波利斯双城 · 南达科他总统山 · 北美麦田",
+      "landmarks": "Minneapolis · Mt. Rushmore · Wheat Belt",
       "score": 16,
       "tier": "T1",
-      "rating": "粮仓安居",
+      "rating": "HEARTLAND CALM",
       "risks": {
         "crime": 26,
         "cost": 26,
@@ -251,27 +251,27 @@ window.USA_DATA = {
         "infra": 36,
         "tension": 28
       },
-      "highlight": "北美广袤麦浪与双城医疗底盘扎实，房价亲民、邻里平和，仅须应对冬雪",
-      "summary_html": "从明尼苏达万湖到堪萨斯黄金麦田，是美国农业命脉与低生活成本安居腹地。<span class=\"d-hl\">房价仅约东西海岸三分之一、社区淳朴平稳，主要考验在严冬暴雪与春夏强对流天气</span>。",
-      "warning": "春夏季自驾留意草原强对流警报，冬季长途备足防寒毯与满油出行",
+      "highlight": "Vast wheat country, solid Twin Cities hospitals, cheap housing, calm neighbors; only winter snow tests you",
+      "summary_html": "From Minnesota lakes to Kansas wheat, this is America's farm heart and low-cost refuge. <span class=\"d-hl\">Housing costs a third of coastal prices, communities stay steady, and winter blizzards and spring storms test you</span>.",
+      "warning": "Spring storms on plains drives; carry blankets and full fuel.",
       "scenery_img": "../assets/scenery/northern_plains.jpg",
-      "scenery_caption": "北美大平原 · 南达科他荒地国家公园与辽阔草原天际",
+      "scenery_caption": "South Dakota badlands under a wide prairie sky",
       "fpv_mode": "northern_plains_road",
-      "fpv_note": "态势：金色麦田与经典红谷仓公路笔直延伸，晴朗白云下风车缓转视野通透"
+      "fpv_note": "STATUS: Golden wheat, a red barn ahead and slow wind turbines under clear skies"
     },
     {
       "order": 7,
       "id": "capital_corridor",
-      "name": "联邦首都圈与宾州走廊",
+      "name": "Capitol Corridor",
       "en_name": "CAPITOL & CHESAPEAKE",
       "motto": "E PLURIBUS UNUM",
       "route": "I-95",
-      "env_tag": "联邦心脏 · 冰火两极",
+      "env_tag": "FEDERAL CORE · SHARP DIVIDE",
       "coords": "38°53'N 77°02'W",
-      "landmarks": "白宫国会山 · 费城独立厅 · 北弗吉尼亚科技廊",
+      "landmarks": "White House · Independence Hall · NoVA Tech",
       "score": 7,
       "tier": "T2",
-      "rating": "联邦重廊",
+      "rating": "POWER & SPLIT",
       "risks": {
         "crime": 58,
         "cost": 72,
@@ -280,27 +280,27 @@ window.USA_DATA = {
         "infra": 48,
         "tension": 70
       },
-      "highlight": "白宫联邦中枢、顶尖医院与北弗吉尼亚富裕郊区林立，但巴尔的摩与费城局部治安拉警",
-      "summary_html": "串联华盛顿政治心脏、北弗吉尼亚数据中心走廊与宾州常春藤名校，就业稳健。<span class=\"d-hl\">但联邦政策博弈、频繁抗议游行叠加巴尔的摩与费城部分街区高犯罪率，冷暖分化剧烈</span>。",
-      "warning": "华盛顿特区出行尽量留在西北区与国家广场，避开巴尔的摩老城夜间偏巷",
+      "highlight": "The federal core, top hospitals and wealthy NoVA suburbs, offset by Baltimore and Philadelphia crime",
+      "summary_html": "Washington's political heart, Northern Virginia's data centers and Pennsylvania's Ivy League schools keep jobs steady. <span class=\"d-hl\">But federal policy fights, protests and high crime in parts of Baltimore and Philadelphia split the region</span>.",
+      "warning": "DC: stay Northwest and on the Mall; avoid Baltimore alleys at night.",
       "scenery_img": "../assets/scenery/capital_corridor.jpg",
-      "scenery_caption": "华盛顿特区 · 暮色中的美国国会大厦圆顶与联邦广场",
+      "scenery_caption": "The U.S. Capitol dome at dusk",
       "fpv_mode": "capital_corridor_mall",
-      "fpv_note": "态势：暮色国家广场倒映国会山圆顶，车队警灯穿梭联邦大道，上空直升机巡航"
+      "fpv_note": "STATUS: Dusk on the National Mall, Capitol dome mirrored, motorcades and helicopters overhead"
     },
     {
       "order": 8,
       "id": "southwest_border",
-      "name": "西南荒漠与美墨边关",
+      "name": "Southwest Border",
       "en_name": "SONORAN BORDERLAND",
       "motto": "SONORAN HEAT & BORDER",
       "route": "I-10",
-      "env_tag": "炙热极旱 · 边境高频",
+      "env_tag": "EXTREME HEAT · BORDER PRESSURE",
       "coords": "33°27'N 112°04'W",
-      "landmarks": "凤凰城热岛 · 大峡谷红岩 · 美墨边境铁墙带",
+      "landmarks": "Phoenix · Grand Canyon · Border Wall",
       "score": -31,
       "tier": "T4",
-      "rating": "炙热边关",
+      "rating": "HEAT & BORDER",
       "risks": {
         "crime": 76,
         "cost": 58,
@@ -309,27 +309,27 @@ window.USA_DATA = {
         "infra": 74,
         "tension": 92
       },
-      "highlight": "凤凰城频破46℃致命热浪与水危机，叠加美墨边境执法高压对峙与治安拉警",
-      "summary_html": "坐拥大峡谷奇观与拉斯维加斯不夜城，但近年气候与边境压力双双逼近极限。<span class=\"d-hl\">夏季连续月余破45℃致命热浪、科罗拉多河水资源告警，美墨边关执法冲突频发</span>。",
-      "warning": "夏季正午严禁在沙漠徒步，靠近南部边境公路切勿偏离主道与陌生人接触",
+      "highlight": "Phoenix breaks 46°C heat and water alarms, while border enforcement standoffs and crime intensify",
+      "summary_html": "The Grand Canyon and Las Vegas dazzle, but climate and border pressure both push toward the limit. <span class=\"d-hl\">Weeks above 45°C, Colorado River water warnings and repeated U.S.-Mexico enforcement clashes define the summer</span>.",
+      "warning": "No desert hikes at midday; stay on main roads near the border.",
       "scenery_img": "../assets/scenery/southwest_border.jpg",
-      "scenery_caption": "西南荒漠 · 亚利桑那索诺兰红岩落日与巨柱仙人掌",
+      "scenery_caption": "Sonoran red rock and saguaro at sunset",
       "fpv_mode": "southwest_border_watch",
-      "fpv_note": "态势：烈日炙烤索诺兰红岩与钢铁边墙，巡逻直升机探照与沙尘热浪齐袭"
+      "fpv_note": "ALERT: Sun hammers Sonoran rock and steel wall; patrol choppers and dust storms roll in"
     },
     {
       "order": 9,
       "id": "florida",
-      "name": "佛罗里达阳光半岛",
+      "name": "Florida Peninsula",
       "en_name": "SUNSHINE PENINSULA",
       "motto": "IN GOD WE TRUST · FL",
       "route": "I-95",
-      "env_tag": "免税热潮 · 超级飓风",
+      "env_tag": "NO TAX · MEGA HURRICANES",
       "coords": "25°46'N 80°11'W",
-      "landmarks": "迈阿密海滩 · 奥兰多乐园 · 肯尼迪航天港",
+      "landmarks": "Miami Beach · Orlando · Kennedy Space Center",
       "score": -12,
       "tier": "T3",
-      "rating": "飓风热潮",
+      "rating": "HURRICANE SURGE",
       "risks": {
         "crime": 62,
         "cost": 72,
@@ -338,27 +338,27 @@ window.USA_DATA = {
         "infra": 64,
         "tension": 58
       },
-      "highlight": "免个税与阳光海岸吸引全美移民涌入，但大西洋超级飓风与房屋保费翻倍暴涨",
-      "summary_html": "迈阿密国际港、暖冬海岸与航天旅游极具魅力，近年人口净流入稳居全美前列。<span class=\"d-hl\">但大西洋强飓风季连年破纪录、沿海房屋保费翻倍飙升且保险公司接连撤离</span>。",
-      "warning": "6至11月飓风季紧盯NOAA路径图，沿海低洼区切勿抱侥幸留守",
+      "highlight": "No income tax and warm beaches pull newcomers, but Atlantic megastorms and doubled insurance premiums bite",
+      "summary_html": "Miami's port, warm winters and space tourism hold strong appeal, with population inflow among the nation's highest. <span class=\"d-hl\">But record Atlantic hurricane seasons, doubled coastal premiums and insurers pulling out keep risk rising</span>.",
+      "warning": "Track NOAA paths June-November; never ride out a surge in low areas.",
       "scenery_img": "../assets/scenery/florida.jpg",
-      "scenery_caption": "佛罗里达迈阿密 · 比斯坎湾暮色天际线与海岸大桥",
+      "scenery_caption": "Biscayne Bay and Miami's dusk skyline",
       "fpv_mode": "florida_hurricane",
-      "fpv_note": "态势：大西洋超级飓风乌云压境，椰林狂风折弯，闪电撕裂迈阿密海岸夜空"
+      "fpv_note": "ALERT: Atlantic megastorm wall over bent palms; lightning tears the Miami coast"
     },
     {
       "order": 10,
       "id": "colorado_utah",
-      "name": "科州与犹他·高原硅坡",
+      "name": "Colorado & Utah",
       "en_name": "COLORADO & UTAH ROCKIES",
       "motto": "SILICON SLOPES · PEAKS",
       "route": "I-70",
-      "env_tag": "科创高原 · 社区模范",
+      "env_tag": "HIGH-TECH PLATEAU · MODEL TOWNS",
       "coords": "39°44'N 104°59'W",
-      "landmarks": "丹佛落基山麓 · 马龙钟秋湖 · 盐湖城硅坡",
+      "landmarks": "Denver · Maroon Bells · Salt Lake City",
       "score": 19,
       "tier": "T1",
-      "rating": "高原净土",
+      "rating": "SILICON SLOPES",
       "risks": {
         "crime": 24,
         "cost": 52,
@@ -367,27 +367,27 @@ window.USA_DATA = {
         "infra": 32,
         "tension": 26
       },
-      "highlight": "丹佛与盐湖城兼具新兴科创岗位与顶级户外生态，社区秩序稳居全美优等生",
-      "summary_html": "坐拥落基山脉秋日白杨湖景与快速崛起的“硅坡”科技产业集群，全年日照充沛。<span class=\"d-hl\">盐湖城与丹佛郊区治安稳定、教育社区活力出众，是兼顾事业与品质生活的高地</span>。",
-      "warning": "高原紫外线极强且冬季山区暴雪多发，I-70跨山公路须注意雪链管制",
+      "highlight": "Denver and Salt Lake mix new tech jobs with elite outdoors, and community order ranks top-tier",
+      "summary_html": "Rocky Mountain aspen lakes and the fast-rising Silicon Slopes enjoy year-round sun. <span class=\"d-hl\">Salt Lake City and Denver suburbs stay safe and lively, a rare high ground for work and life</span>.",
+      "warning": "High sun burns fast; check I-70 chain rules for winter storms.",
       "scenery_img": "../assets/scenery/colorado_utah.jpg",
-      "scenery_caption": "科罗拉多 · 马龙钟秋日金色白杨林与雪峰镜湖",
+      "scenery_caption": "Maroon Bells aspen gold and mirror lake",
       "fpv_mode": "colorado_utah_alpine",
-      "fpv_note": "态势：金色白杨环绕落基山镜湖，高原朝阳穿过群峰云海洒下澄澈圣光"
+      "fpv_note": "STATUS: Golden aspens ring a Rocky Mountain lake as alpine sun breaks through peaks"
     },
     {
       "order": 11,
       "id": "pacific_nw",
-      "name": "太平洋西北·翡翠雨林",
+      "name": "Pacific Northwest",
       "en_name": "PACIFIC NORTHWEST",
       "motto": "EVERGREEN EMERALD",
       "route": "I-5",
-      "env_tag": "雨幕科创 · 街头两极",
+      "env_tag": "RAIN & TECH · STREET SPLIT",
       "coords": "47°36'N 122°20'W",
-      "landmarks": "西雅图太空针 · 雷尼尔雪山 · 俄勒冈海岸线",
+      "landmarks": "Space Needle · Mt. Rainier · Oregon Coast",
       "score": -4,
       "tier": "T2",
-      "rating": "雨幕两极",
+      "rating": "MIST & DIVIDE",
       "risks": {
         "crime": 58,
         "cost": 82,
@@ -396,27 +396,27 @@ window.USA_DATA = {
         "infra": 48,
         "tension": 56
       },
-      "highlight": "西雅图云端科技高薪与雪山雨林如画，但漫长阴雨与市中心药物失序反差强烈",
-      "summary_html": "云集全球云端科技巨头与雷尼尔雪山温带雨林，郊区湖畔生活品质出类拔萃。<span class=\"d-hl\">但每年大半年阴雨绵绵，西雅图与波特兰核心老街药物失序与高房价形成剧烈割裂</span>。",
-      "warning": "雨季注意情绪调节，晚间尽量避开西雅图三街与波特兰老城东区",
+      "highlight": "Seattle cloud-tech pay and alpine rainforest, set against long gray rains and downtown drug disorder",
+      "summary_html": "Global cloud giants and Rainier's temperate rainforest make lakeside suburbs exceptional. <span class=\"d-hl\">But most of the year is gray rain, while drug disorder and high prices split Seattle and Portland's old cores</span>.",
+      "warning": "Guard your mood in rain season; avoid Third Ave at night.",
       "scenery_img": "../assets/scenery/pacific_nw.jpg",
-      "scenery_caption": "太平洋西北 · 西雅图太空针天际线与云雾雷尼尔雪山",
+      "scenery_caption": "Space Needle beneath clouded Mt. Rainier",
       "fpv_mode": "pacific_nw_rain",
-      "fpv_note": "态势：细密太平洋冷雨滑落玻璃窗，雾中太空针与雪山隐现，街角警灯闪烁"
+      "fpv_note": "STATUS: Cold Pacific drizzle on glass, Space Needle and Rainier fading, corner lights blinking"
     },
     {
       "order": 12,
       "id": "appalachia_tornado",
-      "name": "阿巴拉契亚与龙卷走廊",
+      "name": "Appalachia Valley",
       "en_name": "APPALACHIA & TORNADO ALLEY",
       "motto": "BLUE RIDGE · TORNADO",
       "route": "I-40",
-      "env_tag": "断层矿区 · 强龙卷带",
+      "env_tag": "COAL COUNTRY · TORNADO BELT",
       "coords": "36°10'N 86°47'W",
-      "landmarks": "蓝岭山脉 · 纳什维尔音乐城 · 俄克拉荷马龙卷带",
+      "landmarks": "Blue Ridge · Nashville · Oklahoma Alley",
       "score": -38,
       "tier": "T4",
-      "rating": "断层山谷",
+      "rating": "TORNADO VALLEY",
       "risks": {
         "crime": 82,
         "cost": 36,
@@ -425,27 +425,27 @@ window.USA_DATA = {
         "infra": 84,
         "tension": 78
       },
-      "highlight": "传统矿区衰退、阿片类阴影与医疗缺口深重，春季更直面强龙卷风与高枪案带",
-      "summary_html": "虽有蓝岭山脉风光与乡村音乐底蕴，但西弗吉尼亚至中南山谷长期陷于结构性衰退。<span class=\"d-hl\">阿片类药物过量致死率居高不下、乡村医院萎缩，春季强龙卷风走廊双重夹击</span>。",
-      "warning": "切勿夜晚独行偏远旧矿镇，春季紧盯龙卷风红警并提前确认地下掩体",
+      "highlight": "Fading coal towns, opioid damage and care gaps meet spring tornadoes and high gun violence",
+      "summary_html": "Blue Ridge scenery and country music cannot offset decades of decline from West Virginia to the mid-South. <span class=\"d-hl\">Opioid deaths stay high, rural hospitals close, and spring tornado alley hits hard</span>.",
+      "warning": "Never walk old mining towns at night; know your tornado shelter.",
       "scenery_img": "../assets/scenery/appalachia_tornado.jpg",
-      "scenery_caption": "阿巴拉契亚 · 大雾山国家公园林海与旧木屋山谷",
+      "scenery_caption": "Great Smoky Mountains forest and old cabins",
       "fpv_mode": "appalachia_tornado",
-      "fpv_note": "态势：铅灰超级雷暴压低矿谷，巨型EF-4龙卷风漏斗云与紫电撕裂地平线"
+      "fpv_note": "ALERT: Lead-gray supercell over the mining valley; an EF-4 funnel and violet lightning"
     },
     {
       "order": 13,
       "id": "new_england",
-      "name": "新英格兰·红枫灯塔",
+      "name": "New England Coast",
       "en_name": "NEW ENGLAND SANCTUARY",
       "motto": "LIVE FREE · NEW ENGLAND",
       "route": "US-1",
-      "env_tag": "红枫海岸 · 全美净土",
+      "env_tag": "MAPLE COAST · SAFEST TIER",
       "coords": "43°39'N 70°15'W",
-      "landmarks": "波士顿名校医圈 · 缅因红白灯塔 · 佛蒙特秋枫谷",
+      "landmarks": "Boston · Maine Lighthouses · Vermont",
       "score": 24,
       "tier": "T1",
-      "rating": "北美净廊",
+      "rating": "TOP 1 HAVEN",
       "risks": {
         "crime": 12,
         "cost": 62,
@@ -454,27 +454,27 @@ window.USA_DATA = {
         "infra": 28,
         "tension": 18
       },
-      "highlight": "最平稳 TOP 1 反转登顶！全美最低枪击率、顶级医教底蕴与静谧枫林海湾",
-      "summary_html": "美国建国文化摇篮，串联波士顿顶级医疗高校群与缅因、佛蒙特如画枫林海湾。<span class=\"d-hl\">枪支暴力率全美垫底、社区秩序与公共教育全美领先，是当代美国最从容的避风港</span>。",
-      "warning": "仅波士顿市区房价与冬季取暖费偏高，秋冬季赏枫自驾注意山区防滑",
+      "highlight": "A surprise No.1: America's lowest gun deaths, elite medicine and schools, quiet maple coves",
+      "summary_html": "American history's cradle links Boston's hospitals and universities with Maine and Vermont coves. <span class=\"d-hl\">Gun violence is the nation's lowest, schools and local order lead the country, making it America's calmest refuge</span>.",
+      "warning": "Boston housing and winter heat cost more; watch icy fall roads.",
       "scenery_img": "../assets/scenery/new_england.jpg",
-      "scenery_caption": "新英格兰缅因 · 岩石海岸灯塔与澄澈大西洋晨曦",
+      "scenery_caption": "Maine's rocky coast lighthouse at dawn",
       "fpv_mode": "new_england_lighthouse",
-      "fpv_note": "态势：最平稳 TOP 1 净土！红枫灯塔沐浴大西洋金色晨曦与体积圣光，白帆静渡"
+      "fpv_note": "STATUS: Top-1 sanctuary. Maple lighthouse in Atlantic dawn light, white sails drifting"
     },
     {
       "order": 14,
       "id": "carolinas_georgia",
-      "name": "东南佐治亚与卡罗来纳",
+      "name": "Carolinas & Georgia",
       "en_name": "CAROLINAS & GEORGIA",
       "motto": "PEACH STATE · PIEDMONT",
       "route": "I-85",
-      "env_tag": "新兴热土 · 拥堵枪案",
+      "env_tag": "NEW BOOM · GRIDLOCK & GUNS",
       "coords": "33°45'N 84°23'W",
-      "landmarks": "亚特兰大航空港 · 夏洛特金融城 · 北卡研究三角",
+      "landmarks": "Atlanta · Charlotte · Research Triangle",
       "score": -14,
       "tier": "T3",
-      "rating": "南方扩张",
+      "rating": "GRIDLOCK BOOM",
       "risks": {
         "crime": 74,
         "cost": 54,
@@ -483,27 +483,27 @@ window.USA_DATA = {
         "infra": 74,
         "tension": 62
       },
-      "highlight": "亚特兰大与北卡三角区产业移民涌入，但高速瘫痪、枪案抬升与风暴洪涝频袭",
-      "summary_html": "坐拥全球最繁忙航空枢纽亚特兰大与北卡研究三角，新兴制造与物流岗位充沛。<span class=\"d-hl\">但人口急剧膨胀拖垮州际公路、核心城区枪案率居高不下，沿海与山地洪涝频发</span>。",
-      "warning": "亚特兰大避开晚间城南偏区，飓风季内陆山地亦须严防强降雨山洪",
+      "highlight": "Atlanta and the Research Triangle draw industry, but gridlock, rising shootings and storm floods hit",
+      "summary_html": "The world's busiest airport and North Carolina's Research Triangle power new manufacturing and logistics jobs. <span class=\"d-hl\">But runaway growth chokes interstates, core-city shootings stay high, and coastal and mountain floods hit often</span>.",
+      "warning": "Skip south Atlanta at night; inland mountains flood in storm season.",
       "scenery_img": "../assets/scenery/carolinas_georgia.jpg",
-      "scenery_caption": "佐治亚亚特兰大 · 东南大都会暮色摩天楼群",
+      "scenery_caption": "Atlanta's southeastern skyline at dusk",
       "fpv_mode": "carolinas_georgia_gridlock",
-      "fpv_note": "态势：亚特兰大晚高峰十车道彻底锁死，暮色雷雨云压境，警灯与尾灯连成红海"
+      "fpv_note": "ALERT: Ten lanes locked at Atlanta rush hour; storm clouds, taillights and sirens merge"
     },
     {
       "order": 15,
       "id": "deep_south_delta",
-      "name": "深南三角洲与墨西哥湾",
+      "name": "Deep South Delta",
       "en_name": "DEEP SOUTH GULF DELTA",
       "motto": "GULF DELTA · RED ALERT",
       "route": "I-10",
-      "env_tag": "风暴漩涡 · 高危红区",
+      "env_tag": "STORM VORTEX · RED ZONE",
       "coords": "29°57'N 90°04'W",
-      "landmarks": "新奥尔良法国区 · 密西西比三角洲 · 墨西哥湾堤防",
+      "landmarks": "French Quarter · Mississippi Delta · Gulf Levees",
       "score": -48,
       "tier": "T5",
-      "rating": "风暴漩涡",
+      "rating": "STORM VORTEX",
       "risks": {
         "crime": 96,
         "cost": 48,
@@ -512,13 +512,13 @@ window.USA_DATA = {
         "infra": 94,
         "tension": 84
       },
-      "highlight": "压轴爆表！全美最高梯队凶杀枪击率、老化防洪基建与墨西哥湾五级飓风风暴眼",
-      "summary_html": "爵士乐故乡新奥尔良与密西西比河三角洲文化魅力独具，却面临全美最严峻复合困境。<span class=\"d-hl\">人均暴力枪击率长期高居全美前茅，叠加老化电网堤防与墨西哥湾五级超级飓风洪涝</span>。",
-      "warning": "夜间严禁离开法国区主街步入偏僻街巷，强飓风预警发布须第一时间跨州撤离",
+      "highlight": "The finale: America's highest murder rate, decaying flood defenses and Gulf Category-5 hurricane eyes",
+      "summary_html": "New Orleans jazz and Mississippi Delta culture stand alone, yet face the nation's harshest compound crisis. <span class=\"d-hl\">Per-capita shootings lead the country, joined by aging grids and levees and Category-5 Gulf storm floods</span>.",
+      "warning": "Never leave the French Quarter alone at night; evacuate early.",
       "scenery_img": "../assets/scenery/deep_south_delta.jpg",
-      "scenery_caption": "深南三角洲 · 新奥尔良法国区波旁街与墨西哥湾湿地",
+      "scenery_caption": "Bourbon Street and the Gulf wetlands",
       "fpv_mode": "deep_south_storm",
-      "fpv_note": "态势：五级飓风暴雨狂砸新奥尔良防洪堤，双红警灯撕裂夜空、变电站连环爆燃"
+      "fpv_note": "ALERT: Category-5 rain pounds New Orleans levees as twin red beacons and transformers blow"
     }
   ]
 };

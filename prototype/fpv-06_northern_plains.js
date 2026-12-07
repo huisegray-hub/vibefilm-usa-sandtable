@@ -54,7 +54,7 @@
       wet: false, lanes: 2, traffic: false,
     });
 
-    G.drawTargetBox(ctx, 540, 725, 215, "北美粮仓 · 房价亲民秩序稳", "#22c55e", 0.5 + 0.5 * Math.sin(t * 3));
+    G.drawTargetBox(ctx, 540, 725, 215, "HEARTLAND · LOW COST", "#22c55e", 0.5 + 0.5 * Math.sin(t * 3));
     G.drawCinematicVehicleCab(ctx, w, h, t, ox, oy, {
       status: "US-83 // HEARTLAND", speed: "CLEAR · 68 MPH", sub: "LOW COST · HIGH ORDER",
       accent: "#22c55e", alert: 0, hoodC: [38, 64, 96], drops: 0,

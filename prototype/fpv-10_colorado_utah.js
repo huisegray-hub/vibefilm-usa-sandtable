@@ -49,6 +49,6 @@
       alert: 0, drops: 0, sheenCol: [255, 242, 196],
     });
     G.drawCoffeeMug(ctx, 845, 1348, t, "#d4a24c");
-    G.drawTargetBox(ctx, 540, 520, 215, "科州与犹他 · 高原科创净土", "#22c55e", 0.5 + 0.5 * Math.sin(t * 3));
+    G.drawTargetBox(ctx, 540, 520, 215, "ROCKY PEAKS · TOP ORDER", "#22c55e", 0.5 + 0.5 * Math.sin(t * 3));
   };
 })();

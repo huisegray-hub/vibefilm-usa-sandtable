@@ -59,6 +59,6 @@
       leftTitle: "DC // CAPITOL MALL", leftVal: "MOTORCADE · WATCH", rightTitle: "BELTWAY INDEX", rightVal: "SPLIT +07",
       alert: 0, drops: 0, sheenCol: [255, 224, 176],
     });
-    G.drawTargetBox(ctx, 540, HY - 165, 220, "联邦政治中枢 · 冷暖分化", "#eab308", 0.5 + 0.5 * Math.sin(t * 5));
+    G.drawTargetBox(ctx, 540, HY - 165, 220, "DC MALL · CAPITAL SPLIT", "#eab308", 0.5 + 0.5 * Math.sin(t * 5));
   };
 })();

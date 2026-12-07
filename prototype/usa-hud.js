@@ -17,11 +17,11 @@
     const route = card.route || "US-1";
 
     const levels = [
-      { id: "T1", code: "LV-1", name: "宜居稳区", col: "#22c55e" },
-      { id: "T2", code: "LV-2", name: "冰火交织", col: "#eab308" },
-      { id: "T3", code: "LV-3", name: "承压地带", col: "#f97316" },
-      { id: "T4", code: "LV-4", name: "乱象重区", col: "#d946ef" },
-      { id: "T5", code: "LV-5", name: "漩涡红区", col: "#ef4444" },
+      { id: "T1", code: "LV-1", name: "LIVABLE", col: "#22c55e" },
+      { id: "T2", code: "LV-2", name: "MIXED", col: "#eab308" },
+      { id: "T3", code: "LV-3", name: "STRAINED", col: "#f97316" },
+      { id: "T4", code: "LV-4", name: "CRITICAL", col: "#d946ef" },
+      { id: "T5", code: "LV-5", name: "RED ZONE", col: "#ef4444" },
     ];
 
     const ladderSvg = levels.map((lv, i) => {
@@ -39,7 +39,7 @@
           <rect x="36" y="${y}" width="318" height="26" rx="4" fill="${bg}" fill-opacity="${op}" stroke="${act ? "#fff7dc" : "rgba(212,162,76,0.28)"}" stroke-width="${act ? 1.8 : 1}" />
           ${indicator}
           <text x="50" y="${y + 18}" fill="${txtC}" font-size="13.5" font-weight="900" font-family="Consolas, monospace">${lv.code}</text>
-          <text x="195" y="${y + 18.5}" text-anchor="middle" fill="${txtC}" font-size="15.5" font-weight="900" letter-spacing="2">${lv.name}</text>
+          <text x="195" y="${y + 18.5}" text-anchor="middle" fill="${txtC}" font-size="14" font-weight="900" letter-spacing="1.5">${lv.name}</text>
         </g>`;
     }).join("");
 
@@ -74,7 +74,7 @@
 
         <text x="188" y="80" text-anchor="middle" fill="#f3cf7a" font-size="14" font-weight="800" letter-spacing="1.6">★ ${card.rating} ★</text>
         <text id="crestScoreText" x="188" y="140" text-anchor="middle" fill="${tCol}" font-size="62" font-weight="900" font-family="Consolas, 'Segoe UI', sans-serif" filter="url(#usaGlow)">${scoreStr}</text>
-        <text x="188" y="166" text-anchor="middle" fill="#cbd5e1" font-size="13" font-weight="800" letter-spacing="1.8">联邦态势综合分</text>
+        <text x="188" y="166" text-anchor="middle" fill="#cbd5e1" font-size="13" font-weight="800" letter-spacing="1.8">COMPOSITE SCORE</text>
 
         <!-- 5-Tier Federal DEFCON Status Ladder -->
         <text x="36" y="208" fill="#f3cf7a" font-size="12.5" font-weight="900" letter-spacing="1.5">FEDERAL ALERT LADDER</text>
@@ -104,7 +104,7 @@
       const ex = RCX + Math.cos(a) * RR, ey = RCY + Math.sin(a) * RR;
       const lx = RCX + Math.cos(a) * (RR + 28), ly = RCY + Math.sin(a) * (RR + 23) + 6;
       return `<line x1="${RCX}" y1="${RCY}" x2="${ex.toFixed(1)}" y2="${ey.toFixed(1)}" stroke="rgba(212,162,76,0.26)" stroke-width="1" />` +
-        `<text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="middle" fill="#f7f3e8" font-size="16" font-weight="900">${d.label}</text>`;
+        `<text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="middle" fill="#f7f3e8" font-size="13.5" font-weight="900">${d.label}</text>`;
     }).join("");
 
     // Animated Radar Data Polygon & Vertices
@@ -137,7 +137,7 @@
       const topY = BAR_BASE - lit * (BAR_MAX / SEG_N) - 6;
       return `${segs}
         <text x="${bx + 17}" y="${topY.toFixed(1)}" text-anchor="middle" fill="${col}" font-size="17" font-weight="900" font-family="Consolas, monospace">${val}</text>
-        <text x="${bx + 17}" y="368" text-anchor="middle" fill="#f7f3e8" font-size="15.5" font-weight="900">${d.label}</text>`;
+        <text x="${bx + 17}" y="368" text-anchor="middle" fill="#f7f3e8" font-size="10.5" font-weight="900" letter-spacing="0.4">${d.label}</text>`;
     }).join("");
 
     container.innerHTML = `
@@ -154,7 +154,7 @@
         </defs>
         <rect x="4" y="4" width="628" height="394" rx="8" fill="url(#fedPanelBg)" stroke="#d4a24c" stroke-width="2.0" />
         <rect x="10" y="10" width="616" height="44" rx="4" fill="#101f3a" stroke="rgba(212,162,76,0.36)" stroke-width="1" />
-        <text x="24" y="38" fill="#f3cf7a" font-size="19" font-weight="900" letter-spacing="1.6">★ 联邦六维雷达 · 风险频谱</text>
+        <text x="24" y="38" fill="#f3cf7a" font-size="17.5" font-weight="900" letter-spacing="1.6">★ 6-AXIS RADAR &amp; RISK SPECTRUM</text>
         <text x="612" y="37" text-anchor="end" fill="#cbd5e1" font-size="14" font-weight="800" letter-spacing="1.4">${card.motto || card.en_name}</text>
 
         <!-- Vertical divider between Radar & Equalizer -->

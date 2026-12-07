@@ -51,7 +51,7 @@
     G.glow(ctx, cx + 26, HY + 56, 86, strobe > 0 ? [56, 189, 248] : [255, 55, 55], 0.96);
 
     G.drawRain(ctx, w, 1340, t, 175, -14, "rgba(188,224,255,0.44)");
-    G.drawTargetBox(ctx, 540, 420, 210, "曼哈顿雨夜 · 高压高物价", "#f3cf7a", 0.5 + 0.5 * Math.sin(t * 5));
+    G.drawTargetBox(ctx, 540, 420, 210, "MIDTOWN NYC · HIGH COST", "#f3cf7a", 0.5 + 0.5 * Math.sin(t * 5));
     G.drawCinematicVehicleCab(ctx, w, h, t, ox, oy, {
       status: "NYC // MANHATTAN CAB", speed: "RENT $4,200/MO", sub: "I-95 · MIDTOWN WET",
       accent: "#facc15", alert: strobe > 0.6 ? 0.35 : 0, hoodC: [184, 138, 22], drops: 42,

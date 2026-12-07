@@ -51,7 +51,7 @@
       ctx.fillStyle = "rgba(255,212,126,0.11)"; ctx.fillRect(240, sy, 600, 6);
     }
 
-    G.drawTargetBox(ctx, 540, 725, 215, "德州孤星 · 酷热与电网承压", "#eab308", 0.5 + 0.5 * Math.sin(t * 5));
+    G.drawTargetBox(ctx, 540, 725, 215, "TEXAS · 108°F GRID STRAIN", "#eab308", 0.5 + 0.5 * Math.sin(t * 5));
     G.drawCinematicVehicleCab(ctx, w, h, t, ox, oy, {
       status: "TX // ERCOT GRID 94%", speed: "108°F · 75 MPH", sub: "I-35 · HEAT ADVISORY",
       accent: "#f3cf7a", alert: 0.15, hoodC: [98, 42, 34], drops: 0,

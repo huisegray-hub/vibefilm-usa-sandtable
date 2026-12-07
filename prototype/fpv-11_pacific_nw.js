@@ -47,6 +47,6 @@
       alert: 0.18, drops: 52, sheenCol: [186, 224, 248],
     });
     G.drawCoffeeMug(ctx, 845, 1356, t, "#2a9d8f");
-    G.drawTargetBox(ctx, 475, 455, 215, "西雅图雨幕 · 科创与街头割裂", "#eab308", 0.5 + 0.5 * Math.sin(t * 5));
+    G.drawTargetBox(ctx, 475, 455, 215, "SEATTLE · RAIN & SPLIT", "#eab308", 0.5 + 0.5 * Math.sin(t * 5));
   };
 })();

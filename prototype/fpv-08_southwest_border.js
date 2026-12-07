@@ -63,6 +63,6 @@
       leftTitle: "CBP // SONORAN SECTOR", leftVal: "116°F · HEAT RED", rightTitle: "BORDER RADAR", rightVal: "HIGH ALERT",
       alert: 0.65, drops: 0, sheenCol: [255, 180, 120],
     });
-    G.drawTargetBox(ctx, hx, hy, 200, "高温边关 · 巡逻搜查告警", "#d946ef", 0.5 + 0.5 * Math.sin(t * 8));
+    G.drawTargetBox(ctx, hx, hy, 200, "SONORAN BORDER · ALERT", "#d946ef", 0.5 + 0.5 * Math.sin(t * 8));
   };
 })();

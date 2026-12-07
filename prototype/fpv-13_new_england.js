@@ -81,6 +81,6 @@
       alert: 0, drops: 0, sheenCol: [255, 240, 192],
     });
     G.drawCoffeeMug(ctx, 845, 1348, t, "#b22234");
-    G.drawTargetBox(ctx, 240, 650, 225, "全美 TOP 1 反转 · 新英格兰净土", "#22c55e", 0.5 + 0.5 * Math.sin(t * 3));
+    G.drawTargetBox(ctx, 240, 650, 225, "TOP 1 SAFE · NEW ENGLAND", "#22c55e", 0.5 + 0.5 * Math.sin(t * 3));
   };
 })();

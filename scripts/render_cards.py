@@ -1,4 +1,4 @@
-"""Deterministic 30fps Playwright -> FFmpeg Segment Renderer & QA Auditor for 《假如你现在身处美国》 (1080x1920)."""
+"""Deterministic 30fps Playwright -> FFmpeg Segment Renderer & QA Auditor for IF YOU WERE IN THE USA (1080x1920)."""
 import argparse
 import concurrent.futures
 import gc
@@ -11,11 +11,11 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_JSON = ROOT / "data" / "regions.json"
+DATA_JSON = ROOT / "data" / "regions_en.json"
 HTML_URI = (ROOT / "prototype" / "index.html").resolve().as_uri()
 COVER_URI = (ROOT / "prototype" / "cover.html").resolve().as_uri()
-SEG_DIR = ROOT / "build" / "segments"
-COVER_OUT = ROOT / "output" / "假如你现在身处美国_封面.png"
+SEG_DIR = ROOT / "build" / "segments_en"
+COVER_OUT = ROOT / "output" / "USA_Livability_Guide_EN_Cover.png"
 FPS = 30
 
 
@@ -131,7 +131,7 @@ def render_cover() -> None:
 def render_qa_audit() -> None:
     """Capture 1 focus frame + 1 FPV monitor frame for every single card + intro + summary."""
     from PIL import Image
-    qa_dir = ROOT / "build" / "qa"
+    qa_dir = ROOT / "build" / "qa_en"
     qa_dir.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as p:
         browser = launch_browser(p)

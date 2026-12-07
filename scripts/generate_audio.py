@@ -21,7 +21,7 @@ from usa_instruments import (
 )
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_JSON = ROOT / "data" / "regions.json"
+DATA_JSON = ROOT / "data" / "regions_en.json"
 TIER_RMS_DB = {"T1": -20.5, "T2": -17.5, "T3": -14.5, "T4": -11.5, "T5": -8.2}
 # Authentic American Folk Major & Delta Blues Pentatonic Scales
 FOLK_MAJ = [329.63, 369.99, 415.30, 493.88, 554.37, 659.25]
@@ -156,7 +156,7 @@ def main() -> None:
     ap.add_argument("--intro-sec", type=float, default=3.5)
     ap.add_argument("--card-sec", type=float, default=9.0)
     ap.add_argument("--summary-sec", type=float, default=8.0)
-    ap.add_argument("--out", type=Path, default=ROOT / "build" / "soundtrack.wav")
+    ap.add_argument("--out", type=Path, default=ROOT / "build" / "soundtrack_en.wav")
     args = ap.parse_args()
 
     cards = json.loads(DATA_JSON.read_text(encoding="utf-8"))["cards"]

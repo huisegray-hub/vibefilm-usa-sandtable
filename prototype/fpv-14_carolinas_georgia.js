@@ -44,7 +44,7 @@
     });
     G.drawRain(ctx, w, 1345, t, 145, -18, "rgba(210,224,248,0.42)");
 
-    G.drawTargetBox(ctx, 544, 410, 215, "亚特兰大 · 拥堵与枪案承压", "#f97316", 0.5 + 0.5 * Math.sin(t * 6));
+    G.drawTargetBox(ctx, 544, 410, 215, "ATLANTA · I-85 GRIDLOCK", "#f97316", 0.5 + 0.5 * Math.sin(t * 6));
     G.drawCinematicVehicleCab(ctx, w, h, t, ox, oy, {
       status: "ATL I-85 // GRIDLOCK", speed: "14 MPH · DELAY", sub: "STORM & METRO ALERT",
       accent: "#f97316", alert: 0.42, hoodC: [42, 34, 48], drops: 38,

@@ -53,6 +53,6 @@
       alert: 0, drops: 0, sheenCol: [255, 240, 196],
     });
     G.drawCoffeeMug(ctx, 855, 1346, t, "#b22234");
-    G.drawTargetBox(ctx, 540, 500, 215, "北落基雪峰 · 全美极低犯罪", "#22c55e", 0.5 + 0.5 * Math.sin(t * 3));
+    G.drawTargetBox(ctx, 540, 500, 215, "N. ROCKIES · LOW CRIME", "#22c55e", 0.5 + 0.5 * Math.sin(t * 3));
   };
 })();

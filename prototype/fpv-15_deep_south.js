@@ -67,7 +67,7 @@
       leftTitle: "NOLA // CAT-5 RED ALERT", leftVal: "LEVEE SURGE · -48", rightTitle: "SUBSTATION GRID", rightVal: "CRITICAL FAIL",
       alert: 1.0, drops: 64, crack: hitT > 0.08, sheenCol: [255, 140, 96],
     });
-    G.drawTargetBox(ctx, BX, BY - 90, 245, "深南红区 · 五级风暴极危", "#ef4444", 0.5 + 0.5 * Math.sin(t * 16));
+    G.drawTargetBox(ctx, BX, BY - 90, 245, "DEEP SOUTH · CAT-5 ALERT", "#ef4444", 0.5 + 0.5 * Math.sin(t * 16));
     ctx.restore();
   };
 })();

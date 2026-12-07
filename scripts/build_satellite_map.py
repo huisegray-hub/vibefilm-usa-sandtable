@@ -10,7 +10,7 @@ from PIL import Image, ImageEnhance
 
 ROOT = Path(__file__).resolve().parent.parent
 GEOJSON = ROOT / "data" / "us_adm1.geojson"
-DATA_JSON = ROOT / "data" / "regions.json"
+DATA_JSON = ROOT / "data" / "regions_en.json"
 OUT_SAT = ROOT / "assets" / "usa_satellite_base.jpg"
 OUT_GEOM_JS = ROOT / "prototype" / "map-geometry.js"
 OUT_DATA_JS = ROOT / "prototype" / "data.js"
@@ -94,21 +94,21 @@ ZONE_MAP = {
 }
 
 ZONE_META = {
-    "ny_metro":           {"name": "纽约都市圈",     "group": "caution",  "fs": 22, "lon": -75.20, "lat": 42.65},
-    "california":         {"name": "加利福尼亚",     "group": "danger",   "fs": 24, "lon": -119.50,"lat": 36.80},
-    "northern_rockies":   {"name": "北落基·黄石",    "group": "safe",     "fs": 26, "lon": -110.20,"lat": 45.40},
-    "texas":              {"name": "德克萨斯",       "group": "caution",  "fs": 28, "lon": -99.30, "lat": 31.30},
-    "rust_belt":          {"name": "大湖铁锈带",     "group": "danger",   "fs": 24, "lon": -85.80, "lat": 40.90},
-    "northern_plains":    {"name": "北方大平原",     "group": "safe",     "fs": 27, "lon": -97.60, "lat": 43.90},
-    "capital_corridor":   {"name": "首都圈·宾州",    "group": "caution",  "fs": 22, "lon": -77.60, "lat": 39.80},
-    "southwest_border":   {"name": "西南边关",       "group": "critical", "fs": 25, "lon": -111.80,"lat": 35.60},
-    "florida":            {"name": "阳光佛罗里达",   "group": "danger",   "fs": 22, "lon": -81.70, "lat": 28.40},
-    "colorado_utah":      {"name": "科州与犹他",     "group": "safe",     "fs": 25, "lon": -108.50,"lat": 39.20},
-    "pacific_nw":         {"name": "太平洋西北",     "group": "caution",  "fs": 24, "lon": -120.40,"lat": 45.60},
-    "appalachia_tornado": {"name": "阿巴拉契亚",     "group": "critical", "fs": 24, "lon": -91.20, "lat": 36.60},
-    "new_england":        {"name": "新英格兰",       "group": "safe",     "fs": 22, "lon": -70.30, "lat": 44.50},
-    "carolinas_georgia":  {"name": "佐治亚·卡罗来纳","group": "danger",   "fs": 21, "lon": -81.60, "lat": 34.10},
-    "deep_south_delta":   {"name": "深南墨西哥湾",   "group": "hellfire", "fs": 23, "lon": -89.60, "lat": 32.10},
+    "ny_metro":           {"name": "NY TRI-STATE",  "group": "caution",  "fs": 20, "lon": -75.20, "lat": 42.65},
+    "california":         {"name": "CALIFORNIA",    "group": "danger",   "fs": 22, "lon": -119.50,"lat": 36.80},
+    "northern_rockies":   {"name": "N. ROCKIES",    "group": "safe",     "fs": 21, "lon": -110.20,"lat": 45.40},
+    "texas":              {"name": "TEXAS",         "group": "caution",  "fs": 24, "lon": -99.30, "lat": 31.30},
+    "rust_belt":          {"name": "RUST BELT",     "group": "danger",   "fs": 20, "lon": -85.80, "lat": 40.90},
+    "northern_plains":    {"name": "N. PLAINS",     "group": "safe",     "fs": 21, "lon": -97.60, "lat": 43.90},
+    "capital_corridor":   {"name": "CAPITOL BELT",  "group": "caution",  "fs": 19, "lon": -77.60, "lat": 39.80},
+    "southwest_border":   {"name": "SW BORDER",     "group": "critical", "fs": 20, "lon": -111.80,"lat": 35.60},
+    "florida":            {"name": "FLORIDA",       "group": "danger",   "fs": 20, "lon": -81.70, "lat": 28.40},
+    "colorado_utah":      {"name": "CO · UTAH",     "group": "safe",     "fs": 20, "lon": -108.50,"lat": 39.20},
+    "pacific_nw":         {"name": "PACIFIC NW",    "group": "caution",  "fs": 20, "lon": -120.40,"lat": 45.60},
+    "appalachia_tornado": {"name": "APPALACHIA",    "group": "critical", "fs": 19, "lon": -91.20, "lat": 36.60},
+    "new_england":        {"name": "NEW ENGLAND",   "group": "safe",     "fs": 20, "lon": -70.30, "lat": 44.50},
+    "carolinas_georgia":  {"name": "CAROLINAS · GA","group": "danger",   "fs": 19, "lon": -81.60, "lat": 34.10},
+    "deep_south_delta":   {"name": "DEEP SOUTH",    "group": "hellfire", "fs": 19, "lon": -89.60, "lat": 32.10},
 }
 
 
@@ -179,41 +179,41 @@ def build_geometry() -> None:
     }
 
     landmarks_raw = [
-        ("纽约曼哈顿", -74.00, 40.71, "city", "start", "ny_metro"),
-        ("纽瓦克·泽西", -74.17, 40.73, "city", "end", "ny_metro"),
-        ("旧金山·硅谷", -122.42, 37.77, "sect", "start", "california"),
-        ("洛杉矶", -118.24, 34.05, "danger", "start", "california"),
-        ("黄石公园", -110.58, 44.42, "sect", "start", "northern_rockies"),
-        ("博伊西", -116.20, 43.61, "city", "start", "northern_rockies"),
-        ("奥斯汀", -97.74, 30.27, "sect", "start", "texas"),
-        ("达拉斯", -96.80, 32.78, "city", "start", "texas"),
-        ("休斯敦", -95.37, 29.76, "danger", "start", "texas"),
-        ("芝加哥", -87.63, 41.88, "danger", "end", "rust_belt"),
-        ("底特律", -83.05, 42.33, "danger", "start", "rust_belt"),
-        ("明尼阿波利斯", -93.26, 44.98, "sect", "start", "northern_plains"),
-        ("拉什莫尔山", -103.46, 43.88, "sect", "end", "northern_plains"),
-        ("华盛顿特区", -77.04, 38.90, "sect", "end", "capital_corridor"),
-        ("费城", -75.16, 39.95, "city", "start", "capital_corridor"),
-        ("巴尔的摩", -76.61, 39.29, "danger", "start", "capital_corridor"),
-        ("凤凰城", -112.07, 33.45, "danger", "start", "southwest_border"),
-        ("拉斯维加斯", -115.14, 36.17, "city", "end", "southwest_border"),
-        ("埃尔帕索边关", -106.48, 31.76, "danger", "start", "southwest_border"),
-        ("迈阿密", -80.19, 25.76, "danger", "end", "florida"),
-        ("奥兰多", -81.38, 28.54, "city", "end", "florida"),
-        ("丹佛", -104.99, 39.74, "sect", "start", "colorado_utah"),
-        ("盐湖城", -111.89, 40.76, "sect", "end", "colorado_utah"),
-        ("西雅图", -122.33, 47.61, "sect", "start", "pacific_nw"),
-        ("波特兰", -122.68, 45.52, "danger", "start", "pacific_nw"),
-        ("纳什维尔", -86.78, 36.16, "city", "start", "appalachia_tornado"),
-        ("俄克拉荷马城", -97.52, 35.47, "danger", "end", "appalachia_tornado"),
-        ("圣路易斯", -90.20, 38.63, "danger", "start", "appalachia_tornado"),
-        ("波士顿", -71.06, 42.36, "sect", "start", "new_england"),
-        ("缅因波特兰", -70.25, 43.66, "sect", "start", "new_england"),
-        ("亚特兰大", -84.39, 33.75, "danger", "end", "carolinas_georgia"),
-        ("夏洛特", -80.84, 35.23, "city", "start", "carolinas_georgia"),
-        ("新奥尔良", -90.07, 29.95, "danger", "start", "deep_south_delta"),
-        ("杰克逊", -90.18, 32.30, "danger", "end", "deep_south_delta"),
-        ("伯明翰", -86.80, 33.52, "danger", "start", "deep_south_delta"),
+        ("Manhattan", -74.00, 40.71, "city", "start", "ny_metro"),
+        ("Newark", -74.17, 40.73, "city", "end", "ny_metro"),
+        ("SF · Silicon Valley", -122.42, 37.77, "sect", "start", "california"),
+        ("Los Angeles", -118.24, 34.05, "danger", "start", "california"),
+        ("Yellowstone", -110.58, 44.42, "sect", "start", "northern_rockies"),
+        ("Boise", -116.20, 43.61, "city", "start", "northern_rockies"),
+        ("Austin", -97.74, 30.27, "sect", "start", "texas"),
+        ("Dallas", -96.80, 32.78, "city", "start", "texas"),
+        ("Houston", -95.37, 29.76, "danger", "start", "texas"),
+        ("Chicago", -87.63, 41.88, "danger", "end", "rust_belt"),
+        ("Detroit", -83.05, 42.33, "danger", "start", "rust_belt"),
+        ("Minneapolis", -93.26, 44.98, "sect", "start", "northern_plains"),
+        ("Mt. Rushmore", -103.46, 43.88, "sect", "end", "northern_plains"),
+        ("Washington D.C.", -77.04, 38.90, "sect", "end", "capital_corridor"),
+        ("Philadelphia", -75.16, 39.95, "city", "start", "capital_corridor"),
+        ("Baltimore", -76.61, 39.29, "danger", "start", "capital_corridor"),
+        ("Phoenix", -112.07, 33.45, "danger", "start", "southwest_border"),
+        ("Las Vegas", -115.14, 36.17, "city", "end", "southwest_border"),
+        ("El Paso Border", -106.48, 31.76, "danger", "start", "southwest_border"),
+        ("Miami", -80.19, 25.76, "danger", "end", "florida"),
+        ("Orlando", -81.38, 28.54, "city", "end", "florida"),
+        ("Denver", -104.99, 39.74, "sect", "start", "colorado_utah"),
+        ("Salt Lake City", -111.89, 40.76, "sect", "end", "colorado_utah"),
+        ("Seattle", -122.33, 47.61, "sect", "start", "pacific_nw"),
+        ("Portland", -122.68, 45.52, "danger", "start", "pacific_nw"),
+        ("Nashville", -86.78, 36.16, "city", "start", "appalachia_tornado"),
+        ("Oklahoma City", -97.52, 35.47, "danger", "end", "appalachia_tornado"),
+        ("St. Louis", -90.20, 38.63, "danger", "start", "appalachia_tornado"),
+        ("Boston", -71.06, 42.36, "sect", "start", "new_england"),
+        ("Portland ME", -70.25, 43.66, "sect", "start", "new_england"),
+        ("Atlanta", -84.39, 33.75, "danger", "end", "carolinas_georgia"),
+        ("Charlotte", -80.84, 35.23, "city", "start", "carolinas_georgia"),
+        ("New Orleans", -90.07, 29.95, "danger", "start", "deep_south_delta"),
+        ("Jackson", -90.18, 32.30, "danger", "end", "deep_south_delta"),
+        ("Birmingham", -86.80, 33.52, "danger", "start", "deep_south_delta"),
     ]
     landmarks = [{"name": n, "x": proj_mercator(lo, la)[0], "y": proj_mercator(lo, la)[1], "kind": k, "anc": a, "zone": z} for n, lo, la, k, a, z in landmarks_raw]
 
@@ -257,13 +257,13 @@ def build_geometry() -> None:
     geo_labels = [
         {"text": t, "x": proj_mercator(lo, la)[0], "y": proj_mercator(lo, la)[1], "kind": k}
         for t, lo, la, k in [
-            ("太 平 洋", -122.40, 31.60, "sea"),
-            ("大 西 洋", -69.50, 34.80, "sea"),
-            ("墨 西 哥 湾", -90.20, 25.80, "sea"),
-            ("密西西比河", -91.50, 37.80, "sea"),
-            ("美 墨 边 境 警 戒 线", -107.20, 29.30, "alert"),
-            ("加 拿 大", -99.00, 52.20, "neighbor"),
-            ("墨 西 哥", -103.50, 24.50, "neighbor"),
+            ("PACIFIC OCEAN", -122.40, 31.60, "sea"),
+            ("ATLANTIC OCEAN", -69.50, 34.80, "sea"),
+            ("GULF OF MEXICO", -90.20, 25.80, "sea"),
+            ("MISSISSIPPI R.", -91.50, 37.80, "sea"),
+            ("U.S.-MEXICO BORDER", -107.20, 29.30, "alert"),
+            ("CANADA", -99.00, 52.20, "neighbor"),
+            ("MEXICO", -103.50, 24.50, "neighbor"),
         ]
     ]
 

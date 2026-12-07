@@ -1,4 +1,4 @@
-"""One-click build pipeline for 《假如你现在身处美国》 (1080x1920, 30fps, 119.5s)."""
+"""One-click build pipeline for IF YOU WERE IN THE USA (1080x1920, 30fps, 119.5s)."""
 import argparse
 import json
 import subprocess
@@ -7,11 +7,11 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_JSON = ROOT / "data" / "regions.json"
-SEG_DIR = ROOT / "build" / "segments"
-AUDIO_WAV = ROOT / "build" / "soundtrack.wav"
-CONCAT_TXT = ROOT / "build" / "concat.txt"
-OUT_MP4 = ROOT / "output" / "假如你现在身处美国_联邦态势沙盘.mp4"
+DATA_JSON = ROOT / "data" / "regions_en.json"
+SEG_DIR = ROOT / "build" / "segments_en"
+AUDIO_WAV = ROOT / "build" / "soundtrack_en.wav"
+CONCAT_TXT = ROOT / "build" / "concat_en.txt"
+OUT_MP4 = ROOT / "output" / "USA_Livability_Guide_EN.mp4"
 
 
 def run_step(label: str, cmd: list[str]) -> None:
@@ -32,7 +32,7 @@ def concat_and_mux(out_mp4: Path, total_cards: int) -> None:
         raise FileNotFoundError(f"Missing rendered segments: {missing}")
 
     CONCAT_TXT.parent.mkdir(parents=True, exist_ok=True)
-    CONCAT_TXT.write_text("\n".join(f"file 'segments/{f.name}'" for f in seg_files) + "\n", encoding="utf-8")
+    CONCAT_TXT.write_text("\n".join(f"file 'segments_en/{f.name}'" for f in seg_files) + "\n", encoding="utf-8")
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
     cmd = [
         "ffmpeg", "-y", "-hide_banner", "-loglevel", "warning",
