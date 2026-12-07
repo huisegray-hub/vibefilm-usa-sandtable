@@ -1,0 +1,275 @@
+:root {
+  /* Authentic American Cultural Palette: Federal Navy (#0b1220/#1d3557), Old Glory Crimson (#b22234), Liberty Brass Gold (#d4a24c/#f3cf7a), Parchment Ivory (#f7f3e8) */
+  --bg-obsidian: #09101d;
+  --union-navy: #1d3557;
+  --union-navy-dark: #0f1e36;
+  --glory-crimson: #b22234;
+  --liberty-teal: #2a9d8f;
+  --federal-gold: #d4a24c;
+  --federal-gold-bright: #f3cf7a;
+  --parchment-ivory: #f7f3e8;
+  --parchment-soft: #d5ccb8;
+  --text-main: #f7f3e8;
+  --text-sub: #c6d0e0;
+  --tier-color: #22c55e;
+  --tier-glow: rgba(34, 197, 94, 0.55);
+  --font-display: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;
+  --font-body: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", "Segoe UI", sans-serif;
+  --font-mono: "Consolas", "Cascadia Mono", "DejaVu Sans Mono", monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #070c16; color: var(--text-main); font-family: var(--font-body); overflow: hidden; height: 100vh; width: 100vw; }
+.workbench { display: flex; height: 100vh; width: 100vw; }
+.stage-viewport { flex: 1; display: flex; align-items: center; justify-content: center; background: #070c16; overflow: hidden; }
+.stage-scaler { width: 1080px; height: 1920px; transform-origin: center center; box-shadow: 0 28px 90px rgba(0,0,0,0.88); flex-shrink: 0; }
+
+body.render-mode .control-dock { display: none; }
+body.render-mode .stage-viewport { background: #000; padding: 0; }
+body.render-mode .stage-scaler { box-shadow: none; }
+body.frame-mode *, body.frame-mode *::before, body.frame-mode *::after { transition: none !important; animation: none !important; }
+
+.card-stage {
+  position: relative; width: 1080px; height: 1920px; padding: 24px 26px 24px;
+  /* Deep Federal Midnight Navy & Pentagon Tactical Slate Base */
+  background: radial-gradient(circle at 50% 14%, #1a2d4f 0%, #0e192e 48%, #080f1d 100%);
+  display: flex; flex-direction: column; gap: 16px; overflow: hidden;
+}
+.americana-bg-weave {
+  position: absolute; inset: 0; pointer-events: none; opacity: 0.48;
+  background-image:
+    repeating-linear-gradient(45deg, rgba(212,162,76,0.05) 0 1.5px, transparent 1.5px 28px),
+    repeating-linear-gradient(-45deg, rgba(178,34,52,0.06) 0 1.5px, transparent 1.5px 28px),
+    radial-gradient(circle at 50% 88%, rgba(29,53,87,0.30), transparent 64%);
+}
+.navy-vignette {
+  position: absolute; inset: 0; pointer-events: none; z-index: 1;
+  background: radial-gradient(ellipse at 50% 45%, transparent 56%, rgba(4,8,16,0.74) 100%);
+}
+.danger-pulse { position: absolute; inset: 0; pointer-events: none; opacity: 0; border: 6px solid #dc2626; z-index: 22; }
+.card-stage[data-tier="T5"] .danger-pulse { opacity: 1; box-shadow: inset 0 0 115px rgba(220,38,38,0.48); }
+
+/* 1. Realistic Satellite USA Map Frame (1110px) + Stars & Stripes Trim */
+.map-box {
+  position: relative; z-index: 2; width: 100%; height: 1110px;
+  background: #070f1d;
+  border: 2px solid #d4a24c; border-radius: 4px; overflow: hidden;
+  box-shadow: inset 0 0 42px rgba(0,0,0,0.68), 0 12px 32px rgba(0,0,0,0.62);
+}
+.americana-trim {
+  position: absolute; left: 0; right: 0; height: 10px; z-index: 16; pointer-events: none;
+  background: repeating-linear-gradient(135deg, #1d3557 0 8px, #f3cf7a 8px 10px, #b22234 10px 18px, #f7f3e8 18px 21px);
+  border-top: 1px solid rgba(243,207,122,0.75);
+  border-bottom: 1px solid rgba(243,207,122,0.75);
+}
+.trim-top { top: 0; }
+.trim-bot { bottom: 0; }
+.federal-corner { position: absolute; width: 34px; height: 34px; border-color: #f3cf7a; border-style: solid; z-index: 17; pointer-events: none; }
+.fc-tl { top: 12px; left: 10px; border-width: 4px 0 0 4px; }
+.fc-tr { top: 12px; right: 10px; border-width: 4px 4px 0 0; }
+.fc-bl { bottom: 12px; left: 10px; border-width: 0 0 4px 4px; }
+.fc-br { bottom: 12px; right: 10px; border-width: 0 4px 4px 0; }
+
+.tac-telemetry {
+  position: absolute; top: 22px; right: 20px; z-index: 9;
+  font-family: var(--font-mono); font-size: 16px; font-weight: 800; letter-spacing: 1.5px;
+  color: #f7f3e8; background: rgba(13,22,41,0.92); border: 1.5px solid #d4a24c;
+  padding: 6px 14px; border-radius: 3px;
+}
+.continent-map-svg { width: 100%; height: 100%; }
+.continent-map-svg svg { width: 100%; height: 100%; display: block; }
+
+/* 左上角：星条联邦海军蓝实景侦察窗 */
+.scenery-recon {
+  position: absolute; top: 22px; left: 20px; width: 382px; z-index: 10;
+  background: rgba(13,22,41,0.96); border: 2px solid #d4a24c;
+  border-radius: 4px; overflow: hidden;
+  box-shadow: 0 14px 36px rgba(0,0,0,0.82), 0 0 0 1px rgba(212,162,76,0.28);
+  opacity: 0; transform: translateY(-10px); pointer-events: none;
+}
+.scenery-recon.visible { opacity: 1; transform: translateY(0); }
+.sr-topbar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 6px 12px; background: linear-gradient(90deg, #1d3557, #10203a);
+  border-bottom: 1.5px solid #d4a24c; font-size: 14px; font-weight: 800;
+}
+.sr-live { color: #f7f3e8; display: flex; align-items: center; gap: 6px; letter-spacing: 1.2px; white-space: nowrap; }
+.sr-live i { width: 8px; height: 8px; border-radius: 50%; background: #ef4444; box-shadow: 0 0 8px #ef4444; display: inline-block; }
+.sr-stars { font-size: 10px; color: #f3cf7a; letter-spacing: 2px; opacity: 0.92; }
+.sr-motto { color: #f3cf7a; font-size: 12.5px; font-weight: 800; letter-spacing: 0.8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 190px; }
+.sr-img-wrap { position: relative; width: 100%; height: 212px; overflow: hidden; background: #0a1222; }
+.sr-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; filter: contrast(1.06) saturate(1.06); }
+.sr-caption {
+  padding: 8px 12px; font-size: 15.5px; font-weight: 800; color: #f7f3e8;
+  background: linear-gradient(90deg, rgba(22,36,64,0.97), rgba(11,18,32,0.97));
+  border-top: 1px solid rgba(212,162,76,0.44);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+
+.map-legend {
+  position: absolute; left: 20px; bottom: 22px; z-index: 8; display: flex; gap: 13px;
+  background: rgba(13,22,41,0.92); border: 1.5px solid rgba(212,162,76,0.62); padding: 8px 14px; border-radius: 4px;
+  font-size: 14px; font-weight: 800; letter-spacing: 0.5px; color: #f7f3e8;
+}
+.lg { display: flex; align-items: center; gap: 6px; }
+.sw { width: 13px; height: 13px; border-radius: 2px; display: inline-block; }
+.sw-river { width: 18px; height: 0; border-top: 3.5px solid #38bdf8; display: inline-block; }
+.sw-hwy { width: 18px; height: 0; border-top: 3px dashed #f3cf7a; display: inline-block; }
+.sw-border { width: 18px; height: 0; border-top: 3px dashed #ef4444; display: inline-block; }
+
+/* 2. 原创美国文化双仪区：州际公路盾徽DEFCON塔 + 六维雷达频谱双显仪 (402px) */
+.usa-hud-row { position: relative; z-index: 2; display: grid; grid-template-columns: 376px 1fr; gap: 16px; height: 402px; }
+.capitol-shield-panel, .federal-matrix-panel { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
+.capitol-shield-panel svg, .federal-matrix-panel svg { width: 100%; height: 100%; display: block; }
+
+/* 3. 白宫战情室 · 联邦情报简报卡 (左侧双色竖脊 + EAS 警报底条) */
+.briefing-panel {
+  position: relative; z-index: 2; flex: 1; overflow: hidden;
+  background: linear-gradient(175deg, rgba(20,34,60,0.96), rgba(9,15,28,0.98));
+  border: 1.5px solid rgba(212,162,76,0.62); border-left: 8px solid #b22234; border-radius: 6px;
+  padding: 18px 22px 16px 24px;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+}
+.bp-americana-ribbon {
+  position: absolute; top: 0; left: 0; right: 0; height: 5px;
+  background: linear-gradient(90deg, #b22234 0%, #f3cf7a 36%, #1d3557 72%, #38bdf8 100%);
+}
+.bp-top-strip {
+  display: flex; align-items: center; gap: 16px;
+  border-bottom: 1px solid rgba(212,162,76,0.28); padding-bottom: 11px;
+}
+.env-pill {
+  flex-shrink: 0; font-size: 18px; font-weight: 900; letter-spacing: 0.8px;
+  color: #f7f3e8; background: linear-gradient(90deg, #b22234, #7f1623);
+  border: 1.5px solid #f3cf7a; padding: 5px 14px; border-radius: 4px;
+  box-shadow: 0 2px 12px rgba(178,34,52,0.45);
+}
+.bp-landmarks {
+  font-size: 18px; font-weight: 800; color: #f3cf7a; letter-spacing: 0.3px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.bp-body { font-size: 23.5px; line-height: 1.46; color: #f7f3e8; font-weight: 600; }
+.d-hl { background: rgba(212,162,76,0.22); color: #fff6d6; padding: 1px 7px; border-radius: 3px; border-bottom: 2px solid #d4a24c; }
+
+/* 动态分级安全提示条：按 T1 绿 / T2 金 / T3 橙 / T4 紫 / T5 红 自动切换 */
+.bp-caution-strip {
+  display: flex; align-items: center; gap: 12px; border-radius: 4px; padding: 9px 14px;
+  background: linear-gradient(90deg, rgba(178,34,52,0.36), rgba(32,12,18,0.74));
+  border: 1px solid rgba(239,68,68,0.50); border-left: 6px solid #ef4444;
+}
+.caution-badge {
+  flex-shrink: 0; font-size: 15.5px; font-weight: 900; letter-spacing: 1px;
+  color: #f7f3e8; background: #dc2626; padding: 3px 10px; border-radius: 3px;
+}
+.caution-text { font-size: 18px; font-weight: 800; color: #ff8a80; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.card-stage[data-tier="T1"] .bp-caution-strip { background: linear-gradient(90deg, rgba(21,128,61,0.38), rgba(10,28,22,0.78)); border-color: rgba(34,197,94,0.52); border-left-color: #22c55e; }
+.card-stage[data-tier="T1"] .caution-badge { background: #15803d; }
+.card-stage[data-tier="T1"] .caution-text { color: #86efac; }
+.card-stage[data-tier="T2"] .bp-caution-strip { background: linear-gradient(90deg, rgba(161,98,7,0.36), rgba(32,26,12,0.78)); border-color: rgba(234,179,8,0.52); border-left-color: #eab308; }
+.card-stage[data-tier="T2"] .caution-badge { background: #a16207; }
+.card-stage[data-tier="T2"] .caution-text { color: #fde047; }
+.card-stage[data-tier="T3"] .bp-caution-strip { background: linear-gradient(90deg, rgba(194,65,12,0.38), rgba(36,18,12,0.78)); border-color: rgba(249,115,22,0.55); border-left-color: #f97316; }
+.card-stage[data-tier="T3"] .caution-badge { background: #c2410c; }
+.card-stage[data-tier="T3"] .caution-text { color: #fdba74; }
+.card-stage[data-tier="T4"] .bp-caution-strip { background: linear-gradient(90deg, rgba(162,28,175,0.36), rgba(30,12,38,0.78)); border-color: rgba(217,70,239,0.55); border-left-color: #d946ef; }
+.card-stage[data-tier="T4"] .caution-badge { background: #a21caf; }
+.card-stage[data-tier="T4"] .caution-text { color: #f0abfc; }
+
+/* 电影感开场主题区 */
+.card-stage.is-intro .usa-hud-row, .card-stage.is-intro .briefing-panel,
+.card-stage.is-intro .map-legend, .card-stage.is-intro .scenery-recon { opacity: 0; pointer-events: none; }
+
+.intro-theme-block {
+  position: absolute; left: 48px; right: 48px; top: 1165px; bottom: 44px; z-index: 25;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; gap: 22px; opacity: 0; pointer-events: none;
+}
+.intro-theme-block.visible { opacity: 1; }
+.it-motto {
+  font-size: 27px; font-weight: 800; letter-spacing: 3.5px; color: #f7f3e8;
+  background: linear-gradient(90deg, #1d3557, #10203a);
+  border: 1.5px solid #f3cf7a; padding: 8px 28px; border-radius: 4px;
+  box-shadow: 0 0 28px rgba(29,53,87,0.65);
+}
+.it-title { font-family: var(--font-display); font-size: 98px; line-height: 1.08; font-weight: 900; letter-spacing: 6px; color: #f7f3e8; text-shadow: 0 8px 34px rgba(0,0,0,0.92); }
+.it-title span { color: #f3cf7a; text-shadow: 0 0 34px rgba(212,162,76,0.65); }
+.it-divider {
+  width: 440px; height: 8px; border-radius: 2px;
+  background: repeating-linear-gradient(135deg, #1d3557 0 9px, #f3cf7a 9px 11px, #b22234 11px 20px, #f7f3e8 20px 23px);
+}
+.it-question { font-size: 34px; font-weight: 800; color: #f7f3e8; letter-spacing: 1px; }
+.it-teaser { font-size: 34px; font-weight: 900; color: #ff5c5c; letter-spacing: 2px; text-shadow: 0 0 24px rgba(239,68,68,0.72); }
+
+/* 全屏 1080×1920 监视器第一视角 */
+.fpv-fullscreen { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 30; background: #050810; opacity: 0; pointer-events: none; overflow: hidden; }
+.fpv-fullscreen.visible { opacity: 1; }
+.fpv-fullscreen canvas { width: 1080px; height: 1920px; display: block; }
+.mon-crt { position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(0,0,0,0.15) 0 1px, transparent 1px 4px); }
+.mon-vignette {
+  position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse at 50% 46%, transparent 50%, rgba(0,0,0,0.62) 100%),
+              linear-gradient(180deg, rgba(0,0,0,0.34) 0%, transparent 14%, transparent 74%, rgba(6,10,18,0.92) 100%);
+}
+.mon-corners { position: absolute; inset: 42px; pointer-events: none; z-index: 3; }
+.mc { position: absolute; width: 42px; height: 42px; border-color: rgba(243,207,122,0.75); border-style: solid; }
+.mc-tl { top: 0; left: 0; border-width: 3px 0 0 3px; }
+.mc-tr { top: 0; right: 0; border-width: 3px 3px 0 0; }
+.mc-bl { bottom: 0; left: 0; border-width: 0 0 3px 3px; }
+.mc-br { bottom: 0; right: 0; border-width: 0 3px 3px 0; }
+.mon-crosshair {
+  position: absolute; left: 50%; top: 47%; width: 54px; height: 54px; transform: translate(-50%, -50%);
+  pointer-events: none; z-index: 3; opacity: 0.34;
+  background: linear-gradient(#f7f3e8, #f7f3e8) center / 1.5px 100% no-repeat, linear-gradient(#f7f3e8, #f7f3e8) center / 100% 1.5px no-repeat;
+}
+.mon-stamp {
+  position: absolute; top: 56px; left: 64px; right: 64px; z-index: 4; display: flex; align-items: center; gap: 14px;
+  font-family: var(--font-mono); font-size: 22px; font-weight: 700; letter-spacing: 2px;
+  color: rgba(247,243,232,0.88); text-shadow: 0 2px 10px rgba(0,0,0,0.92);
+}
+.mon-dot { width: 12px; height: 12px; border-radius: 50%; background: #ef4444; box-shadow: 0 0 12px #ef4444; }
+.mon-time { margin-left: auto; color: #f3cf7a; }
+
+.mon-bottom-bar {
+  position: absolute; left: 54px; right: 54px; bottom: 68px; z-index: 5;
+  display: flex; flex-direction: column; align-items: center; gap: 18px;
+}
+.mon-americana-line {
+  width: 100%; height: 6px; border-radius: 2px; opacity: 0.94;
+  background: repeating-linear-gradient(135deg, #1d3557 0 9px, #f3cf7a 9px 11px, #b22234 11px 20px, #f7f3e8 20px 23px);
+}
+.mon-region-lockup { display: flex; align-items: center; gap: 28px; width: 100%; }
+.mon-mini-map { width: 146px; height: 146px; flex-shrink: 0; filter: drop-shadow(0 0 22px rgba(0,0,0,0.92)); }
+.mon-mini-map svg { width: 100%; height: 100%; display: block; }
+.mon-name-col { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+.mon-region-name { font-family: var(--font-display); font-size: 50px; font-weight: 900; letter-spacing: 2px; color: #f7f3e8; line-height: 1.06; text-shadow: 0 6px 26px rgba(0,0,0,0.95); }
+.mon-region-sub { font-size: 21px; font-weight: 700; letter-spacing: 1.5px; color: #f3cf7a; text-shadow: 0 3px 14px rgba(0,0,0,0.95); }
+.mon-event-note { font-size: 22px; font-weight: 700; line-height: 1.38; color: rgba(247,243,232,0.94); text-shadow: 0 2px 12px rgba(0,0,0,0.96); margin-top: 2px; }
+
+/* Summary & Dock */
+.summary-overlay { position: absolute; inset: 0; z-index: 26; background: radial-gradient(circle at 50% 15%, #1a2d4f 0%, #080f1d 72%); padding: 54px 36px 40px; display: flex; flex-direction: column; gap: 20px; opacity: 0; pointer-events: none; }
+.summary-overlay.visible { opacity: 1; pointer-events: auto; }
+.summary-americana-top { position: absolute; top: 0; left: 0; right: 0; height: 14px; background: repeating-linear-gradient(135deg, #1d3557 0 10px, #f3cf7a 10px 13px, #b22234 13px 23px, #f7f3e8 23px 27px); border-bottom: 1.5px solid #f3cf7a; }
+.summary-header { text-align: center; }
+.summary-kicker { color: var(--federal-gold-bright); font-size: 22px; letter-spacing: 4px; font-weight: 800; }
+.summary-title { font-size: 56px; font-weight: 900; color: #f7f3e8; margin: 8px 0 6px; }
+.summary-sub { font-size: 23px; color: var(--text-sub); }
+.summary-tier-bar { display: flex; height: 48px; border-radius: 6px; overflow: hidden; border: 2px solid rgba(212,162,76,0.68); }
+.tier-slice { display: flex; align-items: center; justify-content: center; gap: 5px; min-width: 118px; white-space: nowrap; font-size: 15.5px; font-weight: 900; color: #fff; }
+.tier-face-inline { display: inline-block; vertical-align: middle; }
+.summary-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; flex: 1; }
+.summary-chip { background: rgba(18,31,56,0.94); border: 2px solid var(--federal-gold); border-radius: 6px; padding: 10px 13px; display: flex; flex-direction: column; justify-content: space-between; }
+.summary-chip-top { display: flex; justify-content: space-between; align-items: center; }
+.summary-chip-name { display: flex; align-items: center; gap: 5px; font-size: 16px; font-weight: 900; color: #fff; white-space: nowrap; }
+.summary-chip-score { font-size: 22px; font-weight: 900; }
+.summary-chip-hl { font-size: 15px; line-height: 1.38; color: #dde6f2; margin: 4px 0; }
+.summary-chip-meta { font-size: 13px; color: var(--federal-gold-bright); }
+.control-dock { width: 320px; background: #080e1a; border-left: 1px solid rgba(212,162,76,0.38); padding: 16px; display: flex; flex-direction: column; gap: 10px; overflow-y: auto; }
+.dock-header { display: flex; justify-content: space-between; align-items: center; }
+.dock-spec { font-size: 12px; color: var(--federal-gold-bright); background: rgba(29,53,87,0.55); padding: 3px 8px; border-radius: 4px; }
+.dock-actions, .dock-sub-actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+.dock-btn { background: #14223c; color: #f7f3e8; border: 1px solid rgba(212,162,76,0.48); border-radius: 5px; padding: 8px 6px; font-size: 12.5px; font-weight: 700; cursor: pointer; }
+.dock-btn.primary { background: #b22234; border-color: var(--federal-gold-bright); }
+.card-selector { display: flex; flex-direction: column; gap: 5px; }
+.card-pill { display: flex; align-items: center; justify-content: space-between; padding: 7px 10px; border-radius: 5px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); color: var(--text-main); font-size: 13px; cursor: pointer; }
+.card-pill.active { background: rgba(29,53,87,0.58); border-color: var(--federal-gold); }
